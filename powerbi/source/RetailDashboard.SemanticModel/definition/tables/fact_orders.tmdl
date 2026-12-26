@@ -1,0 +1,269 @@
+/// One row per invoice. Cancellations have IsReturn = 1 and a negative amount.
+table fact_orders
+	lineageTag: 74ddce12-90b1-55ec-97f6-16da591f1348
+
+	/// Sales minus cancellations, including guest checkouts.
+	measure 'Net Revenue' = SUM ( fact_orders[Amount] )
+		formatString: £#,0
+		lineageTag: 8bbe555f-1cc4-5596-bc1b-01ba4ab4965c
+
+	/// Sales before cancellations.
+	measure 'Gross Sales' = CALCULATE ( [Net Revenue], fact_orders[IsReturn] = 0 )
+		formatString: £#,0
+		lineageTag: 3bdfd23e-fb3f-51c1-96be-8cdbf2adc16b
+
+	/// Value of cancelled invoices as a positive number. About half is fees and manual entries.
+	measure 'Returned Value' = - CALCULATE ( [Net Revenue], fact_orders[IsReturn] = 1 )
+		formatString: £#,0
+		lineageTag: af35cfe1-80db-5a8f-88bf-f83322bfc65d
+
+	/// Returned goods as a share of product sales. Postage, fees, manual entries and two giant orders cancelled within minutes are left out.
+	measure 'Product Return Rate (orders)' = DIVIDE ( 0 - CALCULATE ( SUM ( fact_orders[ProductAmount] ), fact_orders[IsReturn] = 1 ), CALCULATE ( SUM ( fact_orders[ProductAmount] ), fact_orders[IsReturn] = 0 ) )
+		formatString: 0.0%
+		lineageTag: 9aff28d2-2ce2-5a08-a075-d408bc0c025e
+
+	/// Invoices that are not cancellations.
+	measure 'Purchase Orders' = CALCULATE ( COUNTROWS ( fact_orders ), fact_orders[IsReturn] = 0 )
+		formatString: #,0
+		lineageTag: d84afc8a-8261-5e34-96ae-5691f84c7dd7
+
+	/// Net revenue per purchase order.
+	measure 'Average Order Value' = DIVIDE ( [Net Revenue], [Purchase Orders] )
+		formatString: £#,0
+		lineageTag: 939f745f-381b-544e-8aaa-7ddba8f8ca9f
+
+	/// Identified customers who bought in the period.
+	measure 'Active Customers' = CALCULATE ( DISTINCTCOUNT ( fact_orders[CustomerKey] ), fact_orders[IsReturn] = 0, dim_customer[CustomerType] = "Identified" )
+		formatString: #,0
+		lineageTag: 58307b57-ace2-5839-bfd4-0e24a9236676
+
+	/// Net revenue from identified customers only.
+	measure 'Customer Revenue' = CALCULATE ( [Net Revenue], dim_customer[CustomerType] = "Identified" )
+		formatString: £#,0
+		lineageTag: 632c95aa-8770-5788-be88-c28939336879
+
+	/// Share of identified-customer revenue in the current filters.
+	measure 'Share of Customer Revenue' = DIVIDE ( [Customer Revenue], CALCULATE ( [Customer Revenue], REMOVEFILTERS ( dim_customer[Segment], dim_customer[SegmentGroup] ) ) )
+		formatString: 0.0%
+		lineageTag: 33cd81e3-fa93-5c6b-adb9-b6525ba981a7
+
+	/// Net revenue per identified customer over the whole period.
+	measure 'Revenue per Customer' = DIVIDE ( [Customer Revenue], [Customers] )
+		formatString: £#,0
+		lineageTag: dfbc0139-ffc6-5b05-a385-0523f56de380
+
+	/// Champions and Loyal Customers as a share of customer revenue.
+	measure 'Core Share of Revenue' = DIVIDE ( CALCULATE ( [Customer Revenue], REMOVEFILTERS ( dim_customer[Segment] ), dim_customer[SegmentGroup] = "Core" ), CALCULATE ( [Customer Revenue], REMOVEFILTERS ( dim_customer[Segment], dim_customer[SegmentGroup] ) ) )
+		formatString: 0.0%
+		lineageTag: 58814324-9319-5615-9a98-6f408d20235f
+
+	/// December 2009 to November 2010, whatever year is selected.
+	measure 'Net Revenue Year 1' = CALCULATE ( [Net Revenue], dim_date[TradingYear] = "Dec 2009 - Nov 2010" )
+		formatString: £#,0
+		lineageTag: c46b8d54-9c5b-538a-badc-ce21c9008260
+
+	/// December 2010 to November 2011, whatever year is selected.
+	measure 'Net Revenue Year 2' = CALCULATE ( [Net Revenue], dim_date[TradingYear] = "Dec 2010 - Nov 2011" )
+		formatString: £#,0
+		lineageTag: 41fd11be-622d-5933-a222-54bb139c0f7b
+
+	/// Compares the two full trading years. Not affected by the year filter.
+	measure 'Net Revenue Change' = 
+			VAR chosenYear = SELECTEDVALUE ( dim_date[TradingYear] )
+			
+			VAR y1 = CALCULATE ( [Net Revenue], dim_date[TradingYear] = "Dec 2009 - Nov 2010" )
+			VAR y2 = CALCULATE ( [Net Revenue], dim_date[TradingYear] = "Dec 2010 - Nov 2011" )
+			VAR change = DIVIDE ( y2 - y1, y1 )
+			RETURN
+				SWITCH ( TRUE (), chosenYear = "Dec 2009 - Nov 2010", "No earlier year", chosenYear = "Dec 2011 (9 days)", "Only 9 days of data", ISBLANK ( y1 ) || ISBLANK ( y2 ), "No comparison", IF ( change >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( change ), "0.0%" ) & " vs year 1" )
+		displayFolder: Card comparisons
+		lineageTag: c1993c06-b9e9-5f14-a541-af0eb3d1621d
+
+	/// Compares the two full trading years. Not affected by the year filter.
+	measure 'Purchase Orders Change' = 
+			VAR chosenYear = SELECTEDVALUE ( dim_date[TradingYear] )
+			
+			VAR y1 = CALCULATE ( [Purchase Orders], dim_date[TradingYear] = "Dec 2009 - Nov 2010" )
+			VAR y2 = CALCULATE ( [Purchase Orders], dim_date[TradingYear] = "Dec 2010 - Nov 2011" )
+			VAR change = DIVIDE ( y2 - y1, y1 )
+			RETURN
+				SWITCH ( TRUE (), chosenYear = "Dec 2009 - Nov 2010", "No earlier year", chosenYear = "Dec 2011 (9 days)", "Only 9 days of data", ISBLANK ( y1 ) || ISBLANK ( y2 ), "No comparison", IF ( change >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( change ), "0.0%" ) & " vs year 1" )
+		displayFolder: Card comparisons
+		lineageTag: 1a96b612-f358-59de-91d8-0af711f207b6
+
+	/// Compares the two full trading years. Not affected by the year filter.
+	measure 'Average Order Value Change' = 
+			VAR chosenYear = SELECTEDVALUE ( dim_date[TradingYear] )
+			
+			VAR y1 = CALCULATE ( [Average Order Value], dim_date[TradingYear] = "Dec 2009 - Nov 2010" )
+			VAR y2 = CALCULATE ( [Average Order Value], dim_date[TradingYear] = "Dec 2010 - Nov 2011" )
+			VAR change = DIVIDE ( y2 - y1, y1 )
+			RETURN
+				SWITCH ( TRUE (), chosenYear = "Dec 2009 - Nov 2010", "No earlier year", chosenYear = "Dec 2011 (9 days)", "Only 9 days of data", ISBLANK ( y1 ) || ISBLANK ( y2 ), "No comparison", IF ( change >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( change ), "0.0%" ) & " vs year 1" )
+		displayFolder: Card comparisons
+		lineageTag: 3fef6d36-0be6-505f-ba3f-36afad219115
+
+	/// Compares the two full trading years. Not affected by the year filter.
+	measure 'Active Customers Change' = 
+			VAR chosenYear = SELECTEDVALUE ( dim_date[TradingYear] )
+			
+			VAR y1 = CALCULATE ( [Active Customers], dim_date[TradingYear] = "Dec 2009 - Nov 2010" )
+			VAR y2 = CALCULATE ( [Active Customers], dim_date[TradingYear] = "Dec 2010 - Nov 2011" )
+			VAR change = DIVIDE ( y2 - y1, y1 )
+			RETURN
+				SWITCH ( TRUE (), chosenYear = "Dec 2009 - Nov 2010", "No earlier year", chosenYear = "Dec 2011 (9 days)", "Only 9 days of data", ISBLANK ( y1 ) || ISBLANK ( y2 ), "No comparison", IF ( change >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( change ), "0.0%" ) & " vs year 1" )
+		displayFolder: Card comparisons
+		lineageTag: ba231501-6afe-5da2-b92a-5d96fcb06e81
+
+	/// Title for the segment chart.
+	measure 'Segment Title' = 
+			VAR segmentRevenue = ADDCOLUMNS ( VALUES ( dim_customer[Segment] ), "@revenue", [Customer Revenue], "@customerShare", [Share of Customers], "@revenueShare", [Share of Customer Revenue] )
+			VAR leader = TOPN ( 1, segmentRevenue, [@revenue], DESC, dim_customer[Segment], ASC )
+			RETURN
+				IF (
+					ISBLANK ( [Customers] ), "No identified customers in this view",
+					MAXX ( leader, dim_customer[Segment] ) & ": " & FORMAT ( MAXX ( leader, [@customerShare] ), "0%" ) & " of customers, " & FORMAT ( MAXX ( leader, [@revenueShare] ), "0%" ) & " of revenue"
+				)
+		displayFolder: Titles and text
+		lineageTag: 3dc0e06f-ea78-5fd9-a3b6-da2e5cc00b36
+
+	/// Green when the change is good, red when it is bad, grey when it is small.
+	measure 'Net Revenue Color' = 
+			VAR chosenYear = SELECTEDVALUE ( dim_date[TradingYear] )
+			
+			VAR y1 = CALCULATE ( [Net Revenue], dim_date[TradingYear] = "Dec 2009 - Nov 2010" )
+			VAR y2 = CALCULATE ( [Net Revenue], dim_date[TradingYear] = "Dec 2010 - Nov 2011" )
+			VAR change = DIVIDE ( y2 - y1, y1 )
+			RETURN
+				IF ( chosenYear IN { "Dec 2009 - Nov 2010", "Dec 2011 (9 days)" } || ISBLANK ( y1 ) || ISBLANK ( y2 ) || ABS ( change ) < 0.005, "#5B6B82", IF ( change > 0, "#1E7B4F", "#B73A3A" ) )
+		displayFolder: Titles and text
+		lineageTag: 845032dd-9246-578c-b637-c78c6627211c
+
+	/// Green when the change is good, red when it is bad, grey when it is small.
+	measure 'Purchase Orders Color' = 
+			VAR chosenYear = SELECTEDVALUE ( dim_date[TradingYear] )
+			
+			VAR y1 = CALCULATE ( [Purchase Orders], dim_date[TradingYear] = "Dec 2009 - Nov 2010" )
+			VAR y2 = CALCULATE ( [Purchase Orders], dim_date[TradingYear] = "Dec 2010 - Nov 2011" )
+			VAR change = DIVIDE ( y2 - y1, y1 )
+			RETURN
+				IF ( chosenYear IN { "Dec 2009 - Nov 2010", "Dec 2011 (9 days)" } || ISBLANK ( y1 ) || ISBLANK ( y2 ) || ABS ( change ) < 0.005, "#5B6B82", IF ( change > 0, "#1E7B4F", "#B73A3A" ) )
+		displayFolder: Titles and text
+		lineageTag: e4af7576-f73a-5e60-82cd-41677cfdeb2a
+
+	/// Green when the change is good, red when it is bad, grey when it is small.
+	measure 'Average Order Value Color' = 
+			VAR chosenYear = SELECTEDVALUE ( dim_date[TradingYear] )
+			
+			VAR y1 = CALCULATE ( [Average Order Value], dim_date[TradingYear] = "Dec 2009 - Nov 2010" )
+			VAR y2 = CALCULATE ( [Average Order Value], dim_date[TradingYear] = "Dec 2010 - Nov 2011" )
+			VAR change = DIVIDE ( y2 - y1, y1 )
+			RETURN
+				IF ( chosenYear IN { "Dec 2009 - Nov 2010", "Dec 2011 (9 days)" } || ISBLANK ( y1 ) || ISBLANK ( y2 ) || ABS ( change ) < 0.005, "#5B6B82", IF ( change > 0, "#1E7B4F", "#B73A3A" ) )
+		displayFolder: Titles and text
+		lineageTag: 127a69b4-7ab1-5861-b064-e9f886f6b782
+
+	/// Green when the change is good, red when it is bad, grey when it is small.
+	measure 'Active Customers Color' = 
+			VAR chosenYear = SELECTEDVALUE ( dim_date[TradingYear] )
+			
+			VAR y1 = CALCULATE ( [Active Customers], dim_date[TradingYear] = "Dec 2009 - Nov 2010" )
+			VAR y2 = CALCULATE ( [Active Customers], dim_date[TradingYear] = "Dec 2010 - Nov 2011" )
+			VAR change = DIVIDE ( y2 - y1, y1 )
+			RETURN
+				IF ( chosenYear IN { "Dec 2009 - Nov 2010", "Dec 2011 (9 days)" } || ISBLANK ( y1 ) || ISBLANK ( y2 ) || ABS ( change ) < 0.005, "#5B6B82", IF ( change > 0, "#1E7B4F", "#B73A3A" ) )
+		displayFolder: Titles and text
+		lineageTag: 36c12d18-bc3e-53fd-b3ff-9703ac1893ce
+
+	/// Recommendation for the Customers page.
+	measure 'Customer Takeaway' = 
+			VAR championCount = CALCULATE ( [Customers], REMOVEFILTERS ( dim_customer[Segment], dim_customer[SegmentGroup] ), dim_customer[Segment] = "Champions" )
+			VAR quietCount = CALCULATE ( [Customers], REMOVEFILTERS ( dim_customer[Segment], dim_customer[SegmentGroup] ), dim_customer[Segment] = "Cannot Lose Them" )
+			VAR quietValue = CALCULATE ( [Revenue per Customer], REMOVEFILTERS ( dim_customer[Segment], dim_customer[SegmentGroup] ), dim_customer[Segment] = "Cannot Lose Them" )
+			VAR quietText = "win back the " & IF ( quietCount = 1, "1 Cannot Lose Them customer, who was worth " & FORMAT ( quietValue, "£#,0" ), FORMAT ( quietCount, "#,0" ) & " Cannot Lose Them customers, who were worth " & FORMAT ( quietValue, "£#,0" ) & " each on average" ) & "."
+			RETURN
+				SWITCH (
+					TRUE (),
+					championCount > 0 && quietCount > 0, "Protect Champions first. Then " & quietText,
+					championCount > 0, "Protect Champions first.",
+					quietCount > 0, "There are no Champions here. Start with the quiet customers: " & quietText,
+					"There are no Champions or Cannot Lose Them customers here."
+				)
+		displayFolder: Titles and text
+		lineageTag: d8b5e5ef-7477-5c2b-a709-ac984fc190cc
+
+	/// Compares the two full trading years. Not affected by the year filter.
+	measure 'Product Return Rate (orders) Change' = 
+			VAR chosenYear = SELECTEDVALUE ( dim_date[TradingYear] )
+			
+			VAR y1 = CALCULATE ( [Product Return Rate (orders)], dim_date[TradingYear] = "Dec 2009 - Nov 2010" )
+			VAR y2 = CALCULATE ( [Product Return Rate (orders)], dim_date[TradingYear] = "Dec 2010 - Nov 2011" )
+			VAR change = y2 - y1
+			RETURN
+				SWITCH ( TRUE (), chosenYear = "Dec 2009 - Nov 2010", "No earlier year", chosenYear = "Dec 2011 (9 days)", "Only 9 days of data", ISBLANK ( y1 ) || ISBLANK ( y2 ), "No comparison", IF ( change >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( change ) * 100, "0.0" ) & " pts" & " vs year 1" )
+		displayFolder: Card comparisons
+		lineageTag: abee8987-1425-5c28-a452-2a2064675066
+
+	/// Green when the rate fell, red when it rose, grey when it moved less than 0.1 points.
+	measure 'Product Return Rate (orders) Color' = 
+			VAR chosenYear = SELECTEDVALUE ( dim_date[TradingYear] )
+			
+			VAR y1 = CALCULATE ( [Product Return Rate (orders)], dim_date[TradingYear] = "Dec 2009 - Nov 2010" )
+			VAR y2 = CALCULATE ( [Product Return Rate (orders)], dim_date[TradingYear] = "Dec 2010 - Nov 2011" )
+			VAR change = y2 - y1
+			RETURN
+				IF ( chosenYear IN { "Dec 2009 - Nov 2010", "Dec 2011 (9 days)" } || ISBLANK ( y1 ) || ISBLANK ( y2 ) || ABS ( change ) < 0.001, "#5B6B82", IF ( change > 0, "#B73A3A", "#1E7B4F" ) )
+		displayFolder: Titles and text
+		lineageTag: 9efcdbef-0d15-5f8b-ba37-fe231fe6a239
+
+	column Invoice
+		dataType: string
+		lineageTag: b3f1b1cb-a62c-57cd-9ed8-8947607bc4a8
+		summarizeBy: none
+		sourceColumn: Invoice
+
+	column OrderDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: c000b68b-6d22-5c47-a17c-3317fcb99d14
+		summarizeBy: none
+		sourceColumn: OrderDate
+
+	column CustomerKey
+		dataType: int64
+		isHidden
+		lineageTag: 62a626fc-f48c-5d84-9017-262c71658ad2
+		summarizeBy: none
+		sourceColumn: CustomerKey
+
+	column IsReturn
+		dataType: int64
+		isHidden
+		lineageTag: 696a2e70-004a-5f42-ae6b-9d5fced6ee03
+		summarizeBy: none
+		sourceColumn: IsReturn
+
+	column Amount
+		dataType: double
+		isHidden
+		lineageTag: 932f7808-7f62-50e6-ba02-f3667b311a9b
+		summarizeBy: none
+		sourceColumn: Amount
+
+	column ProductAmount
+		dataType: double
+		isHidden
+		lineageTag: 4f02a59a-141e-54ea-a88a-ec8fdc26daa3
+		summarizeBy: none
+		sourceColumn: ProductAmount
+
+	partition fact_orders = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText(Text.Combine({fact_orders_part1, fact_orders_part2}), BinaryEncoding.Base64), Compression.Deflate), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"Invoice", type text}, {"OrderDate", type date}, {"CustomerKey", Int64.Type}, {"IsReturn", Int64.Type}, {"Amount", type number}, {"ProductAmount", type number}}, "en-GB")
+				in
+				    Typed

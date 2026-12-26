@@ -1,0 +1,134 @@
+/// The steps between year 1 and year 2 revenue.
+table year_steps
+	lineageTag: 635fe5d2-53d0-5c53-8806-827d90ac4874
+
+	/// Year 2 minus year 1 for customers who bought in year 1.
+	measure 'Existing Customer Change' = CALCULATE ( [Net Revenue Year 2] - [Net Revenue Year 1], KEEPFILTERS ( dim_customer[YearStatus] IN { "Stopped", "Stayed" } ) )
+		formatString: £#,0
+		lineageTag: 2c13d880-01a2-5c17-8c36-ee845705494e
+
+	/// Revenue from customers with no purchase in year 1.
+	measure 'New Customer Change' = CALCULATE ( [Net Revenue Year 2] - [Net Revenue Year 1], KEEPFILTERS ( dim_customer[YearStatus] = "New" ) )
+		formatString: £#,0
+		lineageTag: ec6d8c4f-786e-5bc2-bfe2-cdac7cf17739
+
+	/// Feeds the waterfall chart.
+	measure 'Year Change' = 
+			SWITCH (
+				SELECTEDVALUE ( year_steps[StepOrder] ),
+				1, CALCULATE ( [Net Revenue Year 2] - [Net Revenue Year 1], KEEPFILTERS ( dim_customer[YearStatus] = "Stopped" ) ),
+				2, CALCULATE ( [Net Revenue Year 2] - [Net Revenue Year 1], KEEPFILTERS ( dim_customer[YearStatus] = "Stayed" ) ),
+				3, [New Customer Change],
+				4, CALCULATE ( [Net Revenue Year 2] - [Net Revenue Year 1], KEEPFILTERS ( dim_customer[YearStatus] = "Other" ) ),
+				[Net Revenue Year 2] - [Net Revenue Year 1]
+			)
+		formatString: £#,0
+		lineageTag: 21a720bc-55f6-5c31-913e-e8a66e86b07b
+
+	/// Main finding for the current filters.
+	measure 'Headline' = 
+			CALCULATE (
+				VAR y1 = [Net Revenue Year 1]
+				VAR y2 = [Net Revenue Year 2]
+				VAR growthRate = DIVIDE ( y2 - y1, y1 )
+				VAR orders1 = CALCULATE ( [Purchase Orders], dim_date[TradingYear] = "Dec 2009 - Nov 2010" )
+				VAR orders2 = CALCULATE ( [Purchase Orders], dim_date[TradingYear] = "Dec 2010 - Nov 2011" )
+				VAR tooFew = orders1 < 100 || orders2 < 100
+				VAR direction = IF ( ABS ( growthRate ) < 0.02, "was flat", IF ( growthRate > 0, "grew ", "fell " ) & FORMAT ( ABS ( growthRate ), "0%" ) )
+				VAR existingChange = [Existing Customer Change]
+				VAR newChange = [New Customer Change]
+				RETURN
+					SWITCH (
+						TRUE (),
+						tooFew, "There is not enough data here for a clear finding",
+						ABS ( growthRate ) < 0.02 && existingChange < 0, "Growth has stalled: new customers only replaced what existing ones stopped spending",
+						"Revenue " & direction & ": existing customers spent " & IF ( existingChange < 0, "less", "more" ) & " and new ones added " & IF ( ABS ( newChange ) >= 1000000, FORMAT ( ABS ( newChange ) / 1000000, "£0.00" ) & "M", FORMAT ( ABS ( newChange ) / 1000, "£#,0" ) & "K" )
+					),
+				REMOVEFILTERS ( dim_customer[Segment], dim_customer[SegmentGroup] ),
+				REMOVEFILTERS ( dim_date )
+			)
+		displayFolder: Titles and text
+		lineageTag: d7015fcd-81fd-5406-9f63-ace6a979988a
+
+	/// Recommendation for the current filters.
+	measure 'Summary Recommendation' = 
+			CALCULATE (
+				VAR y1 = [Net Revenue Year 1]
+				VAR y2 = [Net Revenue Year 2]
+				VAR growthRate = DIVIDE ( y2 - y1, y1 )
+				VAR orders1 = CALCULATE ( [Purchase Orders], dim_date[TradingYear] = "Dec 2009 - Nov 2010" )
+				VAR orders2 = CALCULATE ( [Purchase Orders], dim_date[TradingYear] = "Dec 2010 - Nov 2011" )
+				VAR tooFew = orders1 < 100 || orders2 < 100
+				VAR direction = IF ( ABS ( growthRate ) < 0.02, "was flat", IF ( growthRate > 0, "grew ", "fell " ) & FORMAT ( ABS ( growthRate ), "0%" ) )
+				VAR existingChange = [Existing Customer Change]
+				VAR newChange = [New Customer Change]
+				RETURN
+					SWITCH (
+						TRUE (),
+						tooFew, "Choose another country to compare the two years.",
+						- existingChange > newChange, "Protect existing customers first. They spent " & IF ( ABS ( existingChange ) >= 1000000, FORMAT ( ABS ( existingChange ) / 1000000, "£0.00" ) & "M", FORMAT ( ABS ( existingChange ) / 1000, "£#,0" ) & "K" ) & " less in year 2, which is more than the " & IF ( ABS ( newChange ) >= 1000000, FORMAT ( ABS ( newChange ) / 1000000, "£0.00" ) & "M", FORMAT ( ABS ( newChange ) / 1000, "£#,0" ) & "K" ) & " that new customers added.",
+						"Existing customers spent " & IF ( ABS ( existingChange ) >= 1000000, FORMAT ( ABS ( existingChange ) / 1000000, "£0.00" ) & "M", FORMAT ( ABS ( existingChange ) / 1000, "£#,0" ) & "K" ) & IF ( existingChange < 0, " less", " more" ) & " in year 2, and new customers added " & IF ( ABS ( newChange ) >= 1000000, FORMAT ( ABS ( newChange ) / 1000000, "£0.00" ) & "M", FORMAT ( ABS ( newChange ) / 1000, "£#,0" ) & "K" ) & "."
+					),
+				REMOVEFILTERS ( dim_customer[Segment], dim_customer[SegmentGroup] ),
+				REMOVEFILTERS ( dim_date )
+			)
+		displayFolder: Titles and text
+		lineageTag: a4e3f51d-2a6e-5011-bd4c-9485add09332
+
+	/// Title for the waterfall chart.
+	measure 'Bridge Title' = 
+			VAR y1 = [Net Revenue Year 1]
+			VAR y2 = [Net Revenue Year 2]
+			RETURN
+				"Why revenue went from " & IF ( ABS ( y1 ) >= 1000000, FORMAT ( ABS ( y1 ) / 1000000, "£0.00" ) & "M", FORMAT ( ABS ( y1 ) / 1000, "£#,0" ) & "K" ) & " to " & IF ( ABS ( y2 ) >= 1000000, FORMAT ( ABS ( y2 ) / 1000000, "£0.00" ) & "M", FORMAT ( ABS ( y2 ) / 1000, "£#,0" ) & "K" )
+		displayFolder: Titles and text
+		lineageTag: cba3270e-e8ea-5ced-bcb1-973125b230d1
+
+	/// Leaves room under the lowest bar of the waterfall chart for its label.
+	measure 'Bridge Axis Start' = 
+			VAR afterStopped = CALCULATE ( [Year Change], year_steps[StepOrder] = 1 )
+			VAR afterStayed = afterStopped + CALCULATE ( [Year Change], year_steps[StepOrder] = 2 )
+			VAR afterNew = afterStayed + CALCULATE ( [Year Change], year_steps[StepOrder] = 3 )
+			VAR lowest = MIN ( MIN ( 0, afterStopped ), MIN ( afterStayed, afterNew ) )
+			RETURN
+				IF ( lowest < 0, lowest * 1.12 )
+		displayFolder: Titles and text
+		lineageTag: 76dc21c2-7f51-59ea-a24d-1b05df41fb09
+
+	/// Leaves room above the highest bar of the waterfall chart for its label.
+	measure 'Bridge Axis End' = 
+			VAR afterStopped = CALCULATE ( [Year Change], year_steps[StepOrder] = 1 )
+			VAR afterStayed = afterStopped + CALCULATE ( [Year Change], year_steps[StepOrder] = 2 )
+			VAR afterNew = afterStayed + CALCULATE ( [Year Change], year_steps[StepOrder] = 3 )
+			VAR afterOther = afterNew + CALCULATE ( [Year Change], year_steps[StepOrder] = 4 )
+			VAR lowest = MIN ( MIN ( 0, afterStopped ), MIN ( afterStayed, afterNew ) )
+			VAR highest = MAX ( MAX ( MAX ( 0, afterStopped ), MAX ( afterStayed, afterNew ) ), afterOther )
+			RETURN
+				IF ( highest > lowest, highest + ( highest - lowest ) * 0.12 )
+		displayFolder: Titles and text
+		lineageTag: 27ae03db-350e-58cb-a3d7-3992a446e369
+
+	column Step
+		dataType: string
+		lineageTag: 82f46917-f20d-525b-aeed-bc5887249098
+		summarizeBy: none
+		sourceColumn: Step
+		sortByColumn: StepOrder
+
+	column StepOrder
+		dataType: int64
+		isHidden
+		lineageTag: 63af0c73-e606-5fc8-a475-655f72a07050
+		summarizeBy: none
+		sourceColumn: StepOrder
+
+	partition year_steps = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText("Cy5JLdAJBhL+RSmpRVzOpcUl+bmpRcUK5Rn5CkB2QUFqio4hhnhiJVDYiMsvtVwhM0+hMjWxSMFIx5jLvTS1uKRYITEvRSG/JCO1SMeECwA=", BinaryEncoding.Base64), Compression.Deflate), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"Step", type text}, {"StepOrder", Int64.Type}}, "en-GB")
+				in
+				    Typed

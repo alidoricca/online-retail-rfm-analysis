@@ -1,0 +1,13 @@
+/// Settings for the What if page: First-month retention. Whole percentages.
+table 'First-month retention target'
+	lineageTag: c770cd5d-5ab8-5b1d-978c-982af6efb8ad
+
+	column 'First-month retention target'
+		formatString: 0"%"
+		lineageTag: dbe25606-72c5-58b6-96e2-e33dfed5ca44
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition 'First-month retention target' = calculated
+		mode: import
+		source = { 21, 25, 30, 35, 40 }

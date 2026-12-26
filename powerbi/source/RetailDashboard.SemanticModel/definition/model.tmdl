@@ -1,0 +1,29 @@
+model Model
+	culture: en-GB
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-GB
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref expression fact_orders_part1
+ref expression fact_orders_part2
+ref expression fact_products_part1
+ref expression fact_products_part2
+ref expression fact_products_part3
+ref expression fact_products_part4
+
+ref table dim_date
+ref table dim_customer
+ref table dim_product
+ref table fact_orders
+ref table fact_customer_month
+ref table fact_products
+ref table action_list
+ref table product_pairs
+ref table year_steps
+ref table options
+ref table 'First-month retention target'
+ref table 'Drop prevented'
+ref table 'Quiet customers won back'
+ref table 'Extra new customers'

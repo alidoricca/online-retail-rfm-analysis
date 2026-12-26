@@ -1,0 +1,267 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "notes_13",
+  "position": {
+    "x": 726,
+    "y": 96,
+    "z": 13000,
+    "width": 538,
+    "height": 612,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Corrections to the first version",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "14pt",
+                      "color": "#172B4D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "1 to 9 December 2010 appears twice in the source file. One copy was removed, which lowers revenue by £377,488.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cancellations no longer count as orders.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Every score combination now maps to a segment.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Limits",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "14pt",
+                      "color": "#172B4D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "December 2011 has nine days of data and is left out of yearly comparisons and retention.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Guest checkouts are 14% of revenue and cannot be tied to a customer.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "\"New in year 2\" means no purchase in year 1. Some may have bought before the data starts.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Product groups come from words in the product name. Product figures leave out postage, fees and two giant orders cancelled within minutes.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cancellations are worth 7.1% of sales, but about half of that is fees and manual entries. The product return rate counts goods only.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Segments and the action list describe past behaviour. They do not predict who will respond.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "What if",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "14pt",
+                      "color": "#172B4D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The low and high figures use the assumptions on that page. Costs and overlap between options are left out.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

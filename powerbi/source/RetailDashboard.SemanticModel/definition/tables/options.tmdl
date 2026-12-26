@@ -1,0 +1,132 @@
+/// The four what-if options with a low and a high assumption for each.
+table options
+	lineageTag: d71f1438-8e38-52b5-a256-c367127289cd
+
+	/// The chosen setting for each option, as a share.
+	measure 'Slider Change' = 
+			SWITCH (
+				SELECTEDVALUE ( options[OptionOrder] ),
+				1, DIVIDE ( SELECTEDVALUE ( 'First-month retention target'[First-month retention target], 25 ) - 21, 100 ),
+				2, DIVIDE ( SELECTEDVALUE ( 'Drop prevented'[Drop prevented], 10 ), 100 ),
+				3, DIVIDE ( SELECTEDVALUE ( 'Quiet customers won back'[Quiet customers won back], 10 ), 100 ),
+				4, DIVIDE ( SELECTEDVALUE ( 'Extra new customers'[Extra new customers], 5 ), 100 )
+			)
+		formatString: 0%
+		lineageTag: 4d095cb6-21b5-5a4d-bd37-73c45d3a2125
+
+	/// Estimated extra revenue in a year with the cautious assumption.
+	measure 'Extra Revenue Low' = SUMX ( options, options[Base] * options[LowValue] * [Slider Change] )
+		formatString: £#,0
+		lineageTag: cc679dcd-bcdc-5f2e-887f-0eef396837df
+
+	/// Estimated extra revenue in a year with the hopeful assumption.
+	measure 'Extra Revenue High' = SUMX ( options, options[Base] * options[HighValue] * [Slider Change] )
+		formatString: £#,0
+		lineageTag: 2153063e-04ad-5876-801d-b10defb6d2d7
+
+	/// Halfway between the low and high estimates.
+	measure 'Extra Revenue Midpoint' = DIVIDE ( [Extra Revenue Low] + [Extra Revenue High], 2 )
+		formatString: £#,0
+		lineageTag: 83ce641f-5b49-5e07-b1c9-36b5643a85ea
+
+	/// The low and high estimates as text.
+	measure 'Estimate Range' = 
+			CALCULATE (
+				VAR lowEstimate = [Extra Revenue Low]
+				VAR highEstimate = [Extra Revenue High]
+				RETURN
+					IF ( highEstimate = 0, "£0", FORMAT ( lowEstimate / 1000, "£#,0" ) & "K to " & FORMAT ( highEstimate / 1000, "£#,0" ) & "K" ),
+				REMOVEFILTERS ( options )
+			)
+		displayFolder: Titles and text
+		lineageTag: 515d5421-d1a1-58a1-8b6d-583b145f14fd
+
+	/// The estimate as a share of year 2 revenue.
+	measure 'Estimate Share' = 
+			CALCULATE (
+				VAR yearTwo = [Net Revenue Year 2]
+				RETURN
+					IF ( [Extra Revenue High] = 0, "Choose a setting to see an estimate.", "That is " & FORMAT ( DIVIDE ( [Extra Revenue Low], yearTwo ), "0.0%" ) & " to " & FORMAT ( DIVIDE ( [Extra Revenue High], yearTwo ), "0.0%" ) & " of year 2 revenue." ),
+				REMOVEFILTERS ( options )
+			)
+		displayFolder: Titles and text
+		lineageTag: 074cf100-7dc3-5f0b-a586-a5a8518d0bb8
+
+	/// Title for the option comparison.
+	measure 'Largest Option Title' = 
+			CALCULATE (
+				VAR ranked = ADDCOLUMNS ( SUMMARIZE ( options, options[OptionOrder], options[Phrase] ), "@midpoint", [Extra Revenue Midpoint] )
+				VAR topTwo = TOPN ( 2, ranked, [@midpoint], DESC, options[OptionOrder], ASC )
+				VAR best = TOPN ( 1, topTwo, [@midpoint], DESC, options[OptionOrder], ASC )
+				VAR nextBest = TOPN ( 1, topTwo, [@midpoint], ASC, options[OptionOrder], DESC )
+				VAR bestName = MAXX ( best, options[Phrase] )
+				VAR nextName = MAXX ( nextBest, options[Phrase] )
+				VAR closeness = DIVIDE ( MAXX ( nextBest, [@midpoint] ), MAXX ( best, [@midpoint] ) )
+				RETURN
+					IF (
+						[Extra Revenue High] = 0, "Choose a setting to see what each option is worth",
+						IF ( closeness >= 0.9, "At these settings, " & bestName & " and " & nextName & " are worth about the same", "At these settings, " & bestName & " is worth the most" )
+					),
+				REMOVEFILTERS ( options )
+			)
+		displayFolder: Titles and text
+		lineageTag: 4d53c21d-ca2e-5f02-9b3a-f029d01ff46b
+
+	column OptionOrder
+		dataType: int64
+		isHidden
+		lineageTag: 51d24c61-9e1d-54fc-a923-963694280442
+		summarizeBy: none
+		sourceColumn: OptionOrder
+
+	column Option
+		dataType: string
+		lineageTag: a872c432-7638-5514-91ff-afb0053eac7d
+		summarizeBy: none
+		sourceColumn: Option
+		sortByColumn: OptionOrder
+
+	column Phrase
+		dataType: string
+		isHidden
+		lineageTag: ff020a0e-83fb-5890-a0fb-f3177020f04d
+		summarizeBy: none
+		sourceColumn: Phrase
+
+	column Base
+		dataType: double
+		isHidden
+		lineageTag: cb78099e-e296-5d25-a30c-6bd9a0fdf862
+		summarizeBy: none
+		sourceColumn: Base
+
+	column LowValue
+		dataType: double
+		isHidden
+		lineageTag: 747452ca-de45-5b5c-bbb5-0cfb11ef5731
+		summarizeBy: none
+		sourceColumn: LowValue
+
+	column HighValue
+		dataType: double
+		isHidden
+		lineageTag: 3fe16d0f-fdb3-5cf9-90b5-4d047c6a28e3
+		summarizeBy: none
+		sourceColumn: HighValue
+
+	column Assumption
+		dataType: string
+		lineageTag: 8f1723c1-07dd-5870-8239-4c9e24173674
+		summarizeBy: none
+		sourceColumn: Assumption
+
+	partition options = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText("fZJLjtswDIb3OQURYIAE4AiWX7Fn1ylQFOgUKdDXWhNzbGFsyZXkujlPb9KTlbIXTbLoRhRI6udHiscxaGuOriGHx+WOnzqnPOFjPJ7s/E31E+F73Xbr7Y3307BkbiS+086H+8Ga0IGjQGZRaCkEbVog5XpNDjydrGnAxioeZVHlmJa1YJMnB5FXhxq3EtkNhmY4TT7YgTNBwZklBBwNAf0KTq0SrHvqEGbruOqf3+khgd1AjVZmD8Gyh1Vhp36SUy3txXaT4geikWPjhbgfyTRMia8ci7RXYaYpkrxORJZLTERSlNHIis2Xjpbcqqhv5ALXLkRVfBTw1U+qX/D7MzTOjg9QiPIOdtawI3TWE8ydBX4+LtSyWsKq7/dik+F3beBZnV7hx6QpwLNuV+CINmtjIvBF/B+3zCuR1SVKmdcilWWFMiszkaU87W1aJvBWGWMDPEUCbmW4eAs9ec9wBHl2t+Dxn07OgDLnWZ0FfI4ID9yl5Dr1OmyJUX+7yfHRRSoGH6yj66/EF70M+8a7rEJRcus5yrQqRS3r9P+7sG5cvK8DiTRFWd9sgMS0ut6Bvw==", BinaryEncoding.Base64), Compression.Deflate), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"OptionOrder", Int64.Type}, {"Option", type text}, {"Phrase", type text}, {"Base", type number}, {"LowValue", type number}, {"HighValue", type number}, {"Assumption", type text}}, "en-GB")
+				in
+				    Typed

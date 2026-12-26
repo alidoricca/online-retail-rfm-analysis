@@ -1,0 +1,13 @@
+/// Settings for the What if page: Keep top customers spending. Whole percentages.
+table 'Drop prevented'
+	lineageTag: 4653f6e6-8bda-5e1f-9f83-303b51a9b4b3
+
+	column 'Drop prevented'
+		formatString: 0"%"
+		lineageTag: bf34340f-abc7-5f8a-a0a7-b7c1e683e4b0
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition 'Drop prevented' = calculated
+		mode: import
+		source = { 0, 10, 20, 30, 50 }

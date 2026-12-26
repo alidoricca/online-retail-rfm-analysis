@@ -1,0 +1,14 @@
+# Large files that the code downloads or rebuilds
+data/*
+!data/.gitkeep
+output/transaction_detail.csv
+
+# Earlier Power BI file and local leftovers
+Online Retail Customer Analytics.pbix
+*.db
+*.sqbpro
+desktop.ini
+.ipynb_checkpoints/
+__pycache__/
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

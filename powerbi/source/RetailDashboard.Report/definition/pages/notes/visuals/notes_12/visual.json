@@ -1,0 +1,334 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "notes_12",
+  "position": {
+    "x": 176,
+    "y": 96,
+    "z": 12000,
+    "width": 538,
+    "height": 612,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Source",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "14pt",
+                      "color": "#172B4D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "UCI Online Retail II, a public dataset. 1,038,804 cleaned line items, 48,354 invoices and 5,878 customers with a purchase.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Definitions",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "14pt",
+                      "color": "#172B4D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Net revenue: sales minus cancellations, guest checkouts included.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Average order value: net revenue divided by purchase orders.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Product return rate: returned goods as a share of product sales.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Repeat purchase rate: customers with two or more purchase orders.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Retention: share of a cohort that bought in a given later month.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Trading year: December to November.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Spend at risk: usual six-month spend times the chance of not returning.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Segments",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "14pt",
+                      "color": "#172B4D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Customers are scored 1 to 5 on recency, frequency and spend, then mapped to 11 segments in 4 groups. Scores are relative to this customer base.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Core is Champions and Loyal Customers.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Action list",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "14pt",
+                      "color": "#172B4D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Win back: once-frequent customers, quiet for up to a year.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Check in: regulars overdue by twice their usual gap.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Second order: one purchase in the last 90 days.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The chance of returning comes from scoring customers in March and June 2011, then checking who bought in the next six months.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#3B4A61"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

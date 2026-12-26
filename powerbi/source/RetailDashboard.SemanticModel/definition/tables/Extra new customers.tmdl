@@ -1,0 +1,13 @@
+/// Settings for the What if page: Bring in more new customers. Whole percentages.
+table 'Extra new customers'
+	lineageTag: 9efa26fa-c27f-5dc5-adc0-004e2f11e00e
+
+	column 'Extra new customers'
+		formatString: 0"%"
+		lineageTag: 744ceacd-824f-5e1e-98e3-a6ae4638f046
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition 'Extra new customers' = calculated
+		mode: import
+		source = { 0, 5, 10, 20, 30 }

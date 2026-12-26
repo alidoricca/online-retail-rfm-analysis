@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+scipy
+sqlalchemy
+openpyxl
+matplotlib
+seaborn
+jupyter

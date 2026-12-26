@@ -1,0 +1,5 @@
+OptionOrder,Option,Phrase,Base,LowValue,HighValue,Assumption
+1,First-month retention,getting earlier second orders,1584.0,269.84,407.4879,"1,584 new customers a year. One extra order each, worth £270 (median) to £407 (average)."
+2,Keep top customers spending,keeping top customers,5850490.341,0.0561,0.1861,The top 859 customers spent £5.85M. Usual yearly drop: 5.6% (only those who stop) to 18.6% (all).
+3,Win back quiet big spenders,winning back quiet customers,148.396,1149.2168,1363.3284,"260 Cannot Lose Them customers, less the 43% who return anyway. Spend: £1,149 to £1,363."
+4,Bring in more new customers,finding new customers,1584.0,568.64,1286.9192,"1,584 new customers a year. First-year spend: £569 (median) to £1,287 (average)."

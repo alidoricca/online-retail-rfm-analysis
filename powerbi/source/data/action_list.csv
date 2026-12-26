@@ -1,0 +1,723 @@
+Rank,CustomerKey,Customer,Action,Why,MostlyBuys,UsualSixMonths,ReturnChance,SpendAtRisk
+1,13093,13093,Win back,"Quiet for 275 days, usually buys every 9 days",Home and decor,23285.62,0.4395,13051.31
+2,16029,16029,Check in,"Quiet for 38 days, usually buys at least weekly",Bags,26554.52,0.6655,8882.18
+3,16422,16422,Check in,"Quiet for 17 days, usually buys at least weekly",Party and paper,17430.16,0.6655,5830.19
+4,14680,14680,Check in,"Quiet for 25 days, usually buys every 12 days",Bags,14185.06,0.6655,4744.74
+5,15808,15808,Win back,"Quiet for 306 days, usually buys every 22 days",Home and decor,6643.73,0.4395,3723.73
+6,18139,18139,Check in,"Quiet for 17 days, usually buys at least weekly",Party and paper,8393.22,0.6655,2807.44
+7,15032,15032,Win back,"Quiet for 256 days, usually buys every 68 days",Bags,4504.82,0.4395,2524.9
+8,16546,16546,Win back,"Quiet for 290 days, usually buys every 38 days",Christmas,4421.04,0.4395,2477.94
+9,12752,12752,Second order,First order 81 days ago,Baking and kitchen,4366.78,0.4484,2408.56
+10,16553,16553,Check in,"Quiet for 163 days, usually buys every 16 days",Home and decor,7152.08,0.6655,2392.29
+11,13715,13715,Win back,"Quiet for 281 days, usually buys every 22 days",Home and decor,4082.84,0.4395,2288.39
+12,13952,13952,Win back,"Quiet for 217 days, usually buys every 39 days",Baking and kitchen,3812.49,0.4395,2136.86
+13,15195,15195,Second order,First order 2 days ago,Home and decor,3861.0,0.4484,2129.59
+14,13802,13802,Check in,"Quiet for 138 days, usually buys every 29 days",Baking and kitchen,6324.9,0.6655,2115.61
+15,17504,17504,Win back,"Quiet for 206 days, usually buys every 27 days",Home and decor,3674.84,0.4395,2059.7
+16,17509,17509,Check in,"Quiet for 57 days, usually buys at least weekly",Christmas,6100.74,0.6655,2040.63
+17,12980,12980,Check in,"Quiet for 157 days, usually buys every 29 days",Other,6040.6,0.6655,2020.51
+18,14439,14439,Win back,"Quiet for 319 days, usually buys every 92 days",Home and decor,3467.99,0.4395,1943.77
+19,13615,13615,Win back,"Quiet for 318 days, usually buys every 52 days",Home and decor,3106.12,0.4395,1740.94
+20,13027,13027,Check in,"Quiet for 113 days, usually buys every 32 days",Baking and kitchen,5136.0,0.6655,1717.93
+21,17061,17061,Check in,"Quiet for 73 days, usually buys every 16 days",Party and paper,5116.13,0.6655,1711.29
+22,16180,16180,Check in,"Quiet for 100 days, usually buys every 36 days",Bags,5108.74,0.6655,1708.81
+23,16843,16843,Check in,"Quiet for 42 days, usually buys every 20 days",Baking and kitchen,5091.91,0.6655,1703.19
+24,14154,14154,Win back,"Quiet for 239 days, usually buys every 65 days",Home and decor,2866.63,0.4395,1606.71
+25,15235,15235,Win back,"Quiet for 217 days, usually buys every 11 days",Home and decor,2772.76,0.4395,1554.1
+26,14952,14952,Check in,"Quiet for 59 days, usually buys every 22 days",Baking and kitchen,4579.65,0.6655,1531.84
+27,15939,15939,Check in,"Quiet for 89 days, usually buys every 19 days",Candles and lights,4523.82,0.6655,1513.17
+28,18260,18260,Check in,"Quiet for 172 days, usually buys every 25 days",Home and decor,4458.36,0.6655,1491.27
+29,13422,13422,Second order,First order 64 days ago,Baking and kitchen,2626.3,0.4484,1448.57
+30,14828,14828,Win back,"Quiet for 196 days, usually buys every 45 days",Home and decor,2527.65,0.4395,1416.72
+31,12536,12536,Check in,"Quiet for 43 days, usually buys every 8 days",Home and decor,4106.82,0.6655,1373.68
+32,17230,17230,Win back,"Quiet for 264 days, usually buys every 27 days",Tea and tableware,2390.01,0.4395,1339.57
+33,17829,17829,Win back,"Quiet for 298 days, usually buys every 89 days",Home and decor,2340.21,0.4395,1311.66
+34,18073,18073,Check in,"Quiet for 114 days, usually buys every 8 days",Tea and tableware,3864.44,0.6655,1292.61
+35,17313,17313,Second order,First order 31 days ago,Christmas,2328.84,0.4484,1284.5
+36,13564,13564,Check in,"Quiet for 144 days, usually buys every 16 days",Home and decor,3812.28,0.6655,1275.16
+37,14016,14016,Check in,"Quiet for 161 days, usually buys every 54 days",Home and decor,3754.72,0.6655,1255.91
+38,14364,14364,Check in,"Quiet for 108 days, usually buys every 15 days",Bags,3717.35,0.6655,1243.41
+39,16812,16812,Win back,"Quiet for 360 days, usually buys at least weekly",Home and decor,2216.8,0.4395,1242.49
+40,16072,16072,Win back,"Quiet for 288 days, usually buys every 87 days",Home and decor,2164.45,0.4395,1213.15
+41,16745,16745,Check in,"Quiet for 86 days, usually buys every 14 days",Baking and kitchen,3585.35,0.6655,1199.26
+42,16729,16729,Check in,"Quiet for 38 days, usually buys every 10 days",Home and decor,3538.14,0.6655,1183.47
+43,13044,13044,Win back,"Quiet for 291 days, usually buys every 41 days",Home and decor,2102.1,0.4395,1178.2
+44,15505,15505,Check in,"Quiet for 52 days, usually buys every 26 days",Home and decor,3497.14,0.6655,1169.75
+45,12625,12625,Win back,"Quiet for 211 days, usually buys every 128 days",Baking and kitchen,2062.84,0.4395,1156.2
+46,17846,17846,Second order,First order 85 days ago,Other,2033.1,0.4484,1121.38
+47,16065,16065,Win back,"Quiet for 365 days, usually buys every 14 days",Home and decor,1993.53,0.4395,1117.35
+48,18231,18231,Win back,"Quiet for 192 days, usually buys every 19 days",Home and decor,1947.64,0.4395,1091.63
+49,18087,18087,Check in,"Quiet for 98 days, usually buys every 40 days",Home and decor,3255.79,0.6655,1089.02
+50,15491,15491,Check in,"Quiet for 95 days, usually buys every 28 days",Home and decor,3090.85,0.6655,1033.85
+51,14442,14442,Win back,"Quiet for 204 days, usually buys every 81 days",Home and decor,1833.18,0.4395,1027.48
+52,14887,14887,Second order,First order 79 days ago,Bags,1862.0,0.4484,1027.01
+53,17377,17377,Check in,"Quiet for 23 days, usually buys every 9 days",Home and decor,3028.88,0.6655,1013.12
+54,14105,14105,Win back,"Quiet for 239 days, usually buys every 120 days",Home and decor,1806.82,0.4395,1012.7
+55,13631,13631,Check in,"Quiet for 99 days, usually buys every 17 days",Home and decor,3021.77,0.6655,1010.75
+56,12643,12643,Check in,"Quiet for 128 days, usually buys every 44 days",Party and paper,3015.51,0.6655,1008.65
+57,17444,17444,Check in,"Quiet for 147 days, usually buys every 12 days",Baking and kitchen,2940.04,0.6655,983.41
+58,16380,16380,Second order,First order 61 days ago,Candles and lights,1780.59,0.4484,982.11
+59,17406,17406,Win back,"Quiet for 333 days, usually buys every 33 days",Baking and kitchen,1741.65,0.4395,976.17
+60,16751,16751,Second order,First order 30 days ago,Baking and kitchen,1764.72,0.4484,973.35
+61,16010,16010,Win back,"Quiet for 245 days, usually buys every 17 days",Home and decor,1722.11,0.4395,965.22
+62,12377,12377,Win back,"Quiet for 315 days, usually buys every 91 days",Tea and tableware,1713.16,0.4395,960.21
+63,12685,12685,Check in,"Quiet for 28 days, usually buys every 13 days",Baking and kitchen,2863.08,0.6655,957.67
+64,14740,14740,Win back,"Quiet for 197 days, usually buys every 46 days",Candles and lights,1697.46,0.4395,951.41
+65,13707,13707,Win back,"Quiet for 267 days, usually buys every 67 days",Other,1682.93,0.4395,943.26
+66,15947,15947,Second order,First order 82 days ago,Bags,1708.24,0.4484,942.2
+67,15649,15649,Win back,"Quiet for 336 days, usually buys every 17 days",Candles and lights,1660.35,0.4395,930.61
+68,12398,12398,Second order,First order 45 days ago,Home and decor,1635.66,0.4484,902.17
+69,17719,17719,Check in,"Quiet for 37 days, usually buys every 16 days",Home and decor,2683.9,0.6655,897.73
+70,17597,17597,Win back,"Quiet for 213 days, usually buys every 92 days",Home and decor,1554.74,0.4395,871.41
+71,12607,12607,Second order,First order 60 days ago,Baking and kitchen,1579.51,0.4484,871.2
+72,17508,17508,Win back,"Quiet for 280 days, usually buys every 65 days",Home and decor,1538.28,0.4395,862.19
+73,14625,14625,Win back,"Quiet for 196 days, usually buys every 53 days",Home and decor,1533.3,0.4395,859.4
+74,12857,12857,Win back,"Quiet for 210 days, usually buys every 95 days",Christmas,1521.68,0.4395,852.88
+75,17085,17085,Check in,"Quiet for 123 days, usually buys every 23 days",Home and decor,2537.22,0.6655,848.67
+76,17317,17317,Check in,"Quiet for 46 days, usually buys every 22 days",Christmas,2524.02,0.6655,844.26
+77,14081,14081,Win back,"Quiet for 302 days, usually buys every 47 days",Baking and kitchen,1497.36,0.4395,839.26
+78,14465,14465,Win back,"Quiet for 246 days, usually buys every 46 days",Party and paper,1488.4,0.4395,834.23
+79,14461,14461,Check in,"Quiet for 148 days, usually buys every 45 days",Home and decor,2485.82,0.6655,831.48
+80,17204,17204,Check in,"Quiet for 175 days, usually buys every 46 days",Christmas,2482.18,0.6655,830.26
+81,14817,14817,Win back,"Quiet for 200 days, usually buys every 71 days",Home and decor,1473.49,0.4395,825.87
+82,13659,13659,Win back,"Quiet for 205 days, usually buys every 41 days",Home and decor,1469.34,0.4395,823.55
+83,16919,16919,Check in,"Quiet for 156 days, usually buys every 14 days",Home and decor,2427.73,0.6655,812.05
+84,12872,12872,Win back,"Quiet for 326 days, usually buys every 37 days",Candles and lights,1446.3,0.4395,810.63
+85,14045,14045,Check in,"Quiet for 109 days, usually buys every 39 days",Baking and kitchen,2417.67,0.6655,808.68
+86,15057,15057,Win back,"Quiet for 275 days, usually buys every 115 days",Home and decor,1440.23,0.4395,807.23
+87,15379,15379,Check in,"Quiet for 169 days, usually buys every 33 days",Home and decor,2403.22,0.6655,803.85
+88,13475,13475,Win back,"Quiet for 191 days, usually buys every 36 days",Home and decor,1431.78,0.4395,802.5
+89,12755,12755,Win back,"Quiet for 280 days, usually buys every 41 days",Tea and tableware,1410.35,0.4395,790.48
+90,13082,13082,Check in,"Quiet for 126 days, usually buys every 30 days",Other,2340.83,0.6655,782.98
+91,16351,16351,Win back,"Quiet for 332 days, usually buys every 34 days",Bags,1381.96,0.4395,774.57
+92,13963,13963,Win back,"Quiet for 308 days, usually buys every 18 days",Home and decor,1374.16,0.4395,770.2
+93,15281,15281,Check in,"Quiet for 58 days, usually buys every 25 days",Home and decor,2275.0,0.6655,760.96
+94,17409,17409,Check in,"Quiet for 184 days, usually buys every 60 days",Home and decor,2266.74,0.6655,758.2
+95,15222,15222,Win back,"Quiet for 318 days, usually buys every 40 days",Bags,1350.02,0.4395,756.67
+96,17646,17646,Win back,"Quiet for 219 days, usually buys every 46 days",Baking and kitchen,1330.72,0.4395,745.86
+97,14532,14532,Win back,"Quiet for 236 days, usually buys every 46 days",Home and decor,1328.45,0.4395,744.58
+98,13506,13506,Win back,"Quiet for 316 days, usually buys every 36 days",Home and decor,1308.53,0.4395,733.42
+99,18008,18008,Check in,"Quiet for 70 days, usually buys every 29 days",Party and paper,2183.5,0.6655,730.35
+100,17770,17770,Win back,"Quiet for 198 days, usually buys every 21 days",Other,1143.27,0.3629,728.4
+101,14808,14808,Check in,"Quiet for 39 days, usually buys every 19 days",Other,2175.37,0.6655,727.64
+102,15353,15353,Win back,"Quiet for 254 days, usually buys every 80 days",Home and decor,1289.36,0.4395,722.67
+103,12982,12982,Win back,"Quiet for 242 days, usually buys every 52 days",Home and decor,1281.06,0.4395,718.02
+104,14407,14407,Check in,"Quiet for 107 days, usually buys every 34 days",Party and paper,2111.08,0.6655,706.13
+105,16499,16499,Win back,"Quiet for 360 days, usually buys every 27 days",Home and decor,1254.82,0.4395,703.31
+106,16550,16550,Check in,"Quiet for 108 days, usually buys every 37 days",Baking and kitchen,2100.48,0.6655,702.59
+107,17037,17037,Second order,First order 87 days ago,Baking and kitchen,1267.32,0.4484,699.01
+108,15581,15581,Check in,"Quiet for 120 days, usually buys every 17 days",Home and decor,2047.17,0.6655,684.75
+109,15260,15260,Check in,"Quiet for 100 days, usually buys every 26 days",Home and decor,2046.32,0.6655,684.47
+110,13552,13552,Check in,"Quiet for 66 days, usually buys every 28 days",Home and decor,2013.16,0.6655,673.38
+111,16105,16105,Win back,"Quiet for 248 days, usually buys every 89 days",Home and decor,1193.1,0.4395,668.72
+112,16800,16800,Second order,First order 11 days ago,Home and decor,1201.49,0.4484,662.7
+113,12811,12811,Win back,"Quiet for 260 days, usually buys every 42 days",Bags,1033.9,0.3629,658.72
+114,12611,12611,Second order,First order 52 days ago,Baking and kitchen,1193.32,0.4484,658.19
+115,14496,14496,Win back,"Quiet for 311 days, usually buys every 54 days",Home and decor,1170.77,0.4395,656.2
+116,17337,17337,Check in,"Quiet for 151 days, usually buys every 53 days",Home and decor,1944.32,0.6655,650.35
+117,13141,13141,Check in,"Quiet for 84 days, usually buys every 40 days",Home and decor,1941.16,0.6655,649.3
+118,18095,18095,Win back,"Quiet for 312 days, usually buys every 72 days",Home and decor,1151.54,0.4395,645.43
+119,15508,15508,Win back,"Quiet for 189 days, usually buys every 9 days",Tea and tableware,1000.27,0.3629,637.3
+120,13357,13357,Win back,"Quiet for 257 days, usually buys every 92 days",Home and decor,1132.64,0.4395,634.83
+121,13722,13722,Check in,"Quiet for 131 days, usually buys every 57 days",Home and decor,1871.08,0.6655,625.85
+122,18178,18178,Check in,"Quiet for 128 days, usually buys every 53 days",Bags,1860.28,0.6655,622.24
+123,12383,12383,Check in,"Quiet for 184 days, usually buys every 42 days",Baking and kitchen,1839.31,0.6655,615.23
+124,12823,12823,Check in,"Quiet for 74 days, usually buys every 36 days",Home and decor,1836.0,0.6655,614.12
+125,16889,16889,Win back,"Quiet for 194 days, usually buys every 74 days",Baking and kitchen,1086.95,0.4395,609.22
+126,16928,16928,Check in,"Quiet for 80 days, usually buys every 21 days",Home and decor,1812.69,0.6655,606.32
+127,16202,16202,Win back,"Quiet for 360 days, usually buys every 47 days",Home and decor,1080.04,0.4395,605.35
+128,14305,14305,Check in,"Quiet for 71 days, usually buys every 32 days",Home and decor,1803.76,0.6655,603.34
+129,13853,13853,Second order,First order 57 days ago,Baking and kitchen,1090.14,0.4484,601.28
+130,13485,13485,Win back,"Quiet for 233 days, usually buys every 50 days",Home and decor,1061.82,0.4395,595.14
+131,15245,15245,Check in,"Quiet for 134 days, usually buys every 66 days",Other,1776.31,0.6655,594.16
+132,14488,14488,Second order,First order 67 days ago,Christmas,1064.28,0.4484,587.02
+133,17727,17727,Second order,First order 15 days ago,Baking and kitchen,1060.25,0.4484,584.79
+134,14770,14770,Win back,"Quiet for 232 days, usually buys every 60 days",Home and decor,1043.36,0.4395,584.79
+135,14161,14161,Win back,"Quiet for 215 days, usually buys every 85 days",Home and decor,1039.32,0.4395,582.52
+136,17062,17062,Win back,"Quiet for 313 days, usually buys every 25 days",Home and decor,909.89,0.3629,579.71
+137,16260,16260,Second order,First order 50 days ago,Home and decor,1035.45,0.4484,571.12
+138,13874,13874,Win back,"Quiet for 358 days, usually buys every 52 days",Home and decor,1008.55,0.4395,565.28
+139,17723,17723,Check in,"Quiet for 127 days, usually buys every 41 days",Party and paper,1689.2,0.6655,565.02
+140,13052,13052,Win back,"Quiet for 212 days, usually buys every 74 days",Home and decor,1007.79,0.4395,564.85
+141,16529,16529,Win back,"Quiet for 190 days, usually buys every 113 days",Home and decor,1006.0,0.4395,563.85
+142,14431,14431,Win back,"Quiet for 302 days, usually buys every 128 days",Home and decor,1002.18,0.4395,561.71
+143,17656,17656,Check in,"Quiet for 73 days, usually buys every 14 days",Home and decor,1674.69,0.6655,560.16
+144,17197,17197,Second order,First order 29 days ago,Baking and kitchen,1013.01,0.4484,558.74
+145,12582,12582,Win back,"Quiet for 238 days, usually buys every 113 days",Baking and kitchen,990.2,0.4395,555.0
+146,12446,12446,Second order,First order 57 days ago,Baking and kitchen,1002.31,0.4484,552.84
+147,17457,17457,Check in,"Quiet for 126 days, usually buys every 47 days",Candles and lights,1649.6,0.6655,551.77
+148,12976,12976,Win back,"Quiet for 211 days, usually buys every 65 days",Bags,979.58,0.4395,549.04
+149,15789,15789,Win back,"Quiet for 358 days, usually buys every 53 days",Other,966.0,0.4395,541.43
+150,17138,17138,Win back,"Quiet for 275 days, usually buys every 66 days",Home and decor,960.88,0.4395,538.56
+151,17873,17873,Check in,"Quiet for 80 days, usually buys every 38 days",Home and decor,1608.74,0.6655,538.1
+152,12669,12669,Check in,"Quiet for 150 days, usually buys every 53 days",Baking and kitchen,1607.73,0.6655,537.77
+153,16692,16692,Win back,"Quiet for 256 days, usually buys every 62 days",Party and paper,957.35,0.4395,536.58
+154,12550,12550,Second order,First order 79 days ago,Party and paper,964.83,0.4484,532.16
+155,18192,18192,Second order,First order 71 days ago,Tea and tableware,957.97,0.4484,528.38
+156,17837,17837,Check in,"Quiet for 42 days, usually buys every 17 days",Home and decor,1560.53,0.6655,521.98
+157,15576,15576,Second order,First order 37 days ago,Candles and lights,940.67,0.4484,518.84
+158,17152,17152,Win back,"Quiet for 194 days, usually buys every 77 days",Party and paper,915.25,0.4395,512.99
+159,15079,15079,Win back,"Quiet for 212 days, usually buys every 52 days",Candles and lights,908.1,0.4395,508.98
+160,14015,14015,Second order,First order 52 days ago,Home and decor,917.34,0.4484,505.97
+161,17997,17997,Check in,"Quiet for 74 days, usually buys every 13 days",Home and decor,1511.3,0.6655,505.51
+162,16823,16823,Win back,"Quiet for 227 days, usually buys every 85 days",Home and decor,898.88,0.4395,503.81
+163,12623,12623,Win back,"Quiet for 276 days, usually buys every 70 days",Bags,894.01,0.4395,501.08
+164,15427,15427,Check in,"Quiet for 33 days, usually buys at least weekly",Home and decor,1483.14,0.6655,496.09
+165,15066,15066,Second order,First order 53 days ago,Baking and kitchen,893.59,0.4484,492.87
+166,12772,12772,Second order,First order 59 days ago,Baking and kitchen,892.47,0.4484,492.25
+167,15777,15777,Win back,"Quiet for 241 days, usually buys every 54 days",Candles and lights,866.08,0.4395,485.43
+168,14176,14176,Win back,"Quiet for 297 days, usually buys every 21 days",Home and decor,753.56,0.3629,480.11
+169,18239,18239,Win back,"Quiet for 218 days, usually buys every 41 days",Home and decor,856.13,0.4395,479.85
+170,15107,15107,Win back,"Quiet for 311 days, usually buys every 18 days",Baking and kitchen,740.26,0.3629,471.64
+171,12713,12713,Second order,First order 0 days ago,Baking and kitchen,848.55,0.4484,468.03
+172,15167,15167,Win back,"Quiet for 320 days, usually buys every 88 days",Home and decor,829.84,0.4395,465.11
+173,16625,16625,Win back,"Quiet for 274 days, usually buys every 67 days",Bags,825.54,0.4395,462.71
+174,13059,13059,Win back,"Quiet for 249 days, usually buys every 41 days",Baking and kitchen,823.26,0.4395,461.43
+175,15658,15658,Win back,"Quiet for 190 days, usually buys every 78 days",Baking and kitchen,821.24,0.4395,460.3
+176,14434,14434,Check in,"Quiet for 21 days, usually buys every 10 days",Tea and tableware,1372.8,0.6655,459.19
+177,14850,14850,Win back,"Quiet for 311 days, usually buys every 43 days",Home and decor,811.4,0.4395,454.78
+178,15422,15422,Win back,"Quiet for 323 days, usually buys every 58 days",Baking and kitchen,807.51,0.4395,452.6
+179,13239,13239,Win back,"Quiet for 261 days, usually buys every 60 days",Baking and kitchen,789.92,0.4395,442.74
+180,15607,15607,Win back,"Quiet for 336 days, usually buys every 46 days",Home and decor,789.28,0.4395,442.38
+181,15944,15944,Win back,"Quiet for 276 days, usually buys every 150 days",Candles and lights,787.92,0.4395,441.62
+182,14856,14856,Check in,"Quiet for 36 days, usually buys every 10 days",Home and decor,1311.38,0.6655,438.64
+183,13336,13336,Second order,First order 77 days ago,Baking and kitchen,795.12,0.4484,438.56
+184,14988,14988,Win back,"Quiet for 211 days, usually buys every 65 days",Home and decor,780.09,0.4395,437.23
+185,13593,13593,Check in,"Quiet for 108 days, usually buys every 41 days",Home and decor,1305.52,0.6655,436.68
+186,15279,15279,Win back,"Quiet for 354 days, usually buys every 80 days",Home and decor,777.42,0.4395,435.73
+187,14557,14557,Second order,First order 85 days ago,Christmas,788.38,0.4484,434.84
+188,15108,15108,Check in,"Quiet for 141 days, usually buys every 29 days",Baking and kitchen,1291.75,0.6655,432.08
+189,15381,15381,Win back,"Quiet for 213 days, usually buys every 92 days",Party and paper,769.06,0.4395,431.05
+190,16725,16725,Win back,"Quiet for 302 days, usually buys every 33 days",Home and decor,767.34,0.4395,430.08
+191,15100,15100,Win back,"Quiet for 333 days, usually buys every 61 days",Home and decor,766.45,0.4395,429.59
+192,16505,16505,Second order,First order 31 days ago,Christmas,777.6,0.4484,428.9
+193,14267,14267,Check in,"Quiet for 162 days, usually buys every 49 days",Baking and kitchen,1279.09,0.6655,427.84
+194,14130,14130,Win back,"Quiet for 319 days, usually buys every 136 days",Home and decor,762.18,0.4395,427.19
+195,18220,18220,Win back,"Quiet for 226 days, usually buys every 100 days",Home and decor,761.53,0.4395,426.83
+196,15075,15075,Second order,First order 77 days ago,Christmas,773.03,0.4484,426.37
+197,12965,12965,Second order,First order 89 days ago,Home and decor,771.91,0.4484,425.76
+198,13492,13492,Check in,"Quiet for 136 days, usually buys every 39 days",Home and decor,1269.84,0.6655,424.75
+199,14220,14220,Win back,"Quiet for 247 days, usually buys every 107 days",Other,757.5,0.4395,424.57
+200,16480,16480,Second order,First order 75 days ago,Home and decor,769.29,0.4484,424.31
+201,13356,13356,Second order,First order 80 days ago,Baking and kitchen,768.24,0.4484,423.73
+202,14068,14068,Win back,"Quiet for 320 days, usually buys every 119 days",Baking and kitchen,752.48,0.4395,421.76
+203,18104,18104,Second order,First order 37 days ago,Home and decor,754.64,0.4484,416.23
+204,13649,13649,Win back,"Quiet for 256 days, usually buys every 54 days",Home and decor,740.54,0.4395,415.06
+205,16456,16456,Check in,"Quiet for 99 days, usually buys every 43 days",Bags,1239.6,0.6655,414.63
+206,14256,14256,Win back,"Quiet for 260 days, usually buys every 108 days",Baking and kitchen,739.0,0.4395,414.2
+207,14923,14923,Second order,First order 50 days ago,Home and decor,749.1,0.4484,413.18
+208,16045,16045,Check in,"Quiet for 119 days, usually buys every 54 days",Baking and kitchen,1233.06,0.6655,412.44
+209,13354,13354,Second order,First order 71 days ago,Tea and tableware,743.53,0.4484,410.1
+210,18106,18106,Win back,"Quiet for 329 days, usually buys every 73 days",Home and decor,730.73,0.4395,409.57
+211,12603,12603,Second order,First order 21 days ago,Baking and kitchen,739.2,0.4484,407.72
+212,13753,13753,Win back,"Quiet for 287 days, usually buys every 150 days",Home and decor,726.18,0.4395,407.02
+213,16727,16727,Win back,"Quiet for 364 days, usually buys every 108 days",Home and decor,718.71,0.4395,402.83
+214,16503,16503,Check in,"Quiet for 106 days, usually buys every 43 days",Home and decor,1199.02,0.6655,401.06
+215,14414,14414,Check in,"Quiet for 91 days, usually buys every 40 days",Home and decor,1193.74,0.6655,399.29
+216,12853,12853,Check in,"Quiet for 134 days, usually buys every 54 days",Home and decor,1187.75,0.6655,397.29
+217,17761,17761,Second order,First order 32 days ago,Home and decor,712.78,0.4484,393.14
+218,12843,12843,Check in,"Quiet for 65 days, usually buys every 23 days",Home and decor,1167.32,0.6655,390.45
+219,17496,17496,Win back,"Quiet for 358 days, usually buys every 112 days",Tea and tableware,692.94,0.4395,388.39
+220,12612,12612,Second order,First order 74 days ago,Jewellery and accessories,704.04,0.4484,388.32
+221,18082,18082,Second order,First order 25 days ago,Home and decor,703.37,0.4484,387.95
+222,17692,17692,Check in,"Quiet for 127 days, usually buys every 38 days",Home and decor,1159.18,0.6655,387.73
+223,12885,12885,Check in,"Quiet for 63 days, usually buys every 30 days",Baking and kitchen,1158.27,0.6655,387.43
+224,16184,16184,Check in,"Quiet for 64 days, usually buys every 29 days",Home and decor,1155.54,0.6655,386.51
+225,15122,15122,Check in,"Quiet for 114 days, usually buys every 50 days",Bags,1155.14,0.6655,386.38
+226,17714,17714,Win back,"Quiet for 320 days, usually buys every 48 days",Home and decor,688.29,0.4395,385.78
+227,18009,18009,Win back,"Quiet for 235 days, usually buys every 60 days",Jewellery and accessories,682.64,0.4395,382.61
+228,14114,14114,Win back,"Quiet for 273 days, usually buys every 56 days",Home and decor,682.04,0.4395,382.28
+229,17500,17500,Check in,"Quiet for 17 days, usually buys at least weekly",Home and decor,1138.0,0.6655,380.65
+230,14210,14210,Check in,"Quiet for 105 days, usually buys every 40 days",Home and decor,1137.64,0.6655,380.53
+231,13162,13162,Check in,"Quiet for 122 days, usually buys every 41 days",Home and decor,1136.7,0.6655,380.21
+232,12658,12658,Second order,First order 18 days ago,Christmas,686.05,0.4484,378.4
+233,18085,18085,Win back,"Quiet for 330 days, usually buys every 99 days",Tea and tableware,670.92,0.4395,376.05
+234,12478,12478,Second order,First order 3 days ago,Tea and tableware,680.99,0.4484,375.61
+235,13486,13486,Check in,"Quiet for 78 days, usually buys every 38 days",Home and decor,1122.41,0.6655,375.43
+236,12422,12422,Check in,"Quiet for 95 days, usually buys every 39 days",Bags,1116.86,0.6655,373.58
+237,14971,14971,Check in,"Quiet for 35 days, usually buys at least weekly",Home and decor,1116.57,0.6655,373.48
+238,13325,13325,Second order,First order 81 days ago,Christmas,675.3,0.4484,372.47
+239,14195,14195,Win back,"Quiet for 201 days, usually buys every 87 days",Home and decor,662.28,0.4395,371.2
+240,13447,13447,Check in,"Quiet for 23 days, usually buys at least weekly",Home and decor,1104.23,0.6655,369.35
+241,16056,16056,Second order,First order 45 days ago,Baking and kitchen,664.85,0.4484,366.71
+242,13518,13518,Second order,First order 85 days ago,Home and decor,659.44,0.4484,363.72
+243,14693,14693,Win back,"Quiet for 264 days, usually buys every 44 days",Baking and kitchen,569.93,0.3629,363.12
+244,16708,16708,Second order,First order 45 days ago,Christmas,656.63,0.4484,362.17
+245,17894,17894,Check in,"Quiet for 71 days, usually buys every 23 days",Home and decor,1079.28,0.6655,361.01
+246,14352,14352,Check in,"Quiet for 157 days, usually buys every 39 days",Christmas,1078.96,0.6655,360.9
+247,13740,13740,Win back,"Quiet for 240 days, usually buys every 124 days",Home and decor,643.04,0.4395,360.42
+248,18116,18116,Check in,"Quiet for 67 days, usually buys every 29 days",Home and decor,1077.15,0.6655,360.29
+249,17862,17862,Win back,"Quiet for 323 days, usually buys every 80 days",Baking and kitchen,639.54,0.4395,358.46
+250,14669,14669,Win back,"Quiet for 241 days, usually buys every 83 days",Baking and kitchen,635.0,0.4395,355.91
+251,14410,14410,Check in,"Quiet for 92 days, usually buys every 34 days",Home and decor,1061.18,0.6655,354.95
+252,17985,17985,Second order,First order 22 days ago,Jewellery and accessories,634.95,0.4484,350.22
+253,16124,16124,Win back,"Quiet for 317 days, usually buys every 138 days",Home and decor,623.2,0.4395,349.29
+254,16306,16306,Win back,"Quiet for 213 days, usually buys every 37 days",Toys and stationery,547.36,0.3629,348.74
+255,12402,12402,Win back,"Quiet for 323 days, usually buys every 69 days",Bags,622.08,0.4395,348.67
+256,13561,13561,Win back,"Quiet for 215 days, usually buys every 43 days",Home and decor,621.02,0.4395,348.07
+257,17580,17580,Win back,"Quiet for 252 days, usually buys every 42 days",Candles and lights,545.27,0.3629,347.4
+258,17126,17126,Check in,"Quiet for 152 days, usually buys every 39 days",Home and decor,1028.77,0.6655,344.11
+259,15596,15596,Check in,"Quiet for 100 days, usually buys every 50 days",Baking and kitchen,1025.21,0.6655,342.92
+260,12667,12667,Second order,First order 58 days ago,Baking and kitchen,620.13,0.4484,342.04
+261,12868,12868,Check in,"Quiet for 185 days, usually buys every 30 days",Home and decor,1021.88,0.6655,341.81
+262,13863,13863,Win back,"Quiet for 247 days, usually buys every 115 days",Home and decor,608.82,0.4395,341.23
+263,16613,16613,Second order,First order 70 days ago,Home and decor,618.59,0.4484,341.19
+264,15661,15661,Win back,"Quiet for 317 days, usually buys every 37 days",Home and decor,607.98,0.4395,340.76
+265,15275,15275,Second order,First order 37 days ago,Christmas,615.14,0.4484,339.29
+266,15456,15456,Win back,"Quiet for 283 days, usually buys every 50 days",Candles and lights,602.31,0.4395,337.59
+267,12733,12733,Win back,"Quiet for 234 days, usually buys every 152 days",Baking and kitchen,598.3,0.4395,335.34
+268,15706,15706,Check in,"Quiet for 63 days, usually buys every 18 days",Home and decor,1001.81,0.6655,335.09
+269,15182,15182,Check in,"Quiet for 154 days, usually buys every 50 days",Home and decor,1000.04,0.6655,334.5
+270,17990,17990,Win back,"Quiet for 236 days, usually buys every 99 days",Tea and tableware,594.94,0.4395,333.45
+271,13929,13929,Check in,"Quiet for 169 days, usually buys every 52 days",Home and decor,995.89,0.6655,333.11
+272,17724,17724,Check in,"Quiet for 71 days, usually buys every 34 days",Home and decor,995.65,0.6655,333.03
+273,12420,12420,Second order,First order 63 days ago,Baking and kitchen,600.39,0.4484,331.15
+274,18168,18168,Check in,"Quiet for 176 days, usually buys every 37 days",Home and decor,986.18,0.6655,329.87
+275,16883,16883,Check in,"Quiet for 187 days, usually buys every 30 days",Baking and kitchen,965.96,0.6655,323.1
+276,17438,17438,Win back,"Quiet for 253 days, usually buys every 97 days",Tea and tableware,574.45,0.4395,321.97
+277,17578,17578,Win back,"Quiet for 218 days, usually buys every 52 days",Baking and kitchen,501.86,0.3629,319.75
+278,13819,13819,Win back,"Quiet for 301 days, usually buys every 87 days",Bags,570.17,0.4395,319.58
+279,16037,16037,Win back,"Quiet for 269 days, usually buys every 95 days",Other,567.86,0.4395,318.28
+280,14127,14127,Check in,"Quiet for 122 days, usually buys every 61 days",Home and decor,950.04,0.6655,317.78
+281,15830,15830,Second order,First order 37 days ago,Home and decor,576.0,0.4484,317.7
+282,13382,13382,Win back,"Quiet for 280 days, usually buys every 113 days",Home and decor,566.27,0.4395,317.39
+283,17582,17582,Win back,"Quiet for 236 days, usually buys every 97 days",Baking and kitchen,565.08,0.4395,316.72
+284,15707,15707,Check in,"Quiet for 35 days, usually buys every 17 days",Home and decor,945.58,0.6655,316.29
+285,14489,14489,Win back,"Quiet for 207 days, usually buys every 135 days",Bags,562.04,0.4395,315.02
+286,16163,16163,Win back,"Quiet for 232 days, usually buys every 101 days",Party and paper,560.35,0.4395,314.07
+287,17787,17787,Check in,"Quiet for 152 days, usually buys every 73 days",Home and decor,932.6,0.6655,311.94
+288,14344,14344,Check in,"Quiet for 127 days, usually buys every 26 days",Home and decor,929.82,0.6655,311.01
+289,15827,15827,Check in,"Quiet for 73 days, usually buys every 23 days",Baking and kitchen,919.56,0.6655,307.58
+290,13260,13260,Second order,First order 61 days ago,Tea and tableware,557.62,0.4484,307.56
+291,17165,17165,Win back,"Quiet for 284 days, usually buys every 89 days",Home and decor,545.84,0.4395,305.94
+292,13291,13291,Check in,"Quiet for 155 days, usually buys every 51 days",Home and decor,908.34,0.6655,303.83
+293,12390,12390,Second order,First order 79 days ago,Toys and stationery,549.84,0.4484,303.27
+294,17550,17550,Win back,"Quiet for 197 days, usually buys every 59 days",Home and decor,539.7,0.4395,302.49
+295,12722,12722,Check in,"Quiet for 85 days, usually buys every 22 days",Home and decor,904.33,0.6655,302.49
+296,17520,17520,Second order,First order 53 days ago,Christmas,546.81,0.4484,301.6
+297,14870,14870,Win back,"Quiet for 261 days, usually buys every 84 days",Home and decor,538.0,0.4395,301.54
+298,17806,17806,Second order,First order 11 days ago,Other,546.04,0.4484,301.18
+299,13390,13390,Second order,First order 74 days ago,Home and decor,544.08,0.4484,300.09
+300,17343,17343,Win back,"Quiet for 355 days, usually buys every 76 days",Home and decor,531.32,0.4395,297.8
+301,15539,15539,Second order,First order 7 days ago,Christmas,538.46,0.4484,296.99
+302,17142,17142,Win back,"Quiet for 239 days, usually buys every 148 days",Home and decor,529.12,0.4395,296.57
+303,16034,16034,Win back,"Quiet for 196 days, usually buys every 43 days",Candles and lights,462.88,0.3629,294.91
+304,13497,13497,Win back,"Quiet for 282 days, usually buys every 77 days",Home and decor,461.44,0.3629,293.99
+305,16387,16387,Win back,"Quiet for 322 days, usually buys every 79 days",Home and decor,459.28,0.3629,292.61
+306,12479,12479,Second order,First order 11 days ago,Baking and kitchen,527.2,0.4484,290.78
+307,16801,16801,Check in,"Quiet for 163 days, usually buys every 37 days",Home and decor,867.83,0.6655,290.28
+308,17712,17712,Second order,First order 44 days ago,Home and decor,522.91,0.4484,288.42
+309,13037,13037,Check in,"Quiet for 138 days, usually buys every 54 days",Home and decor,855.16,0.6655,286.04
+310,14803,14803,Check in,"Quiet for 162 days, usually buys every 65 days",Tea and tableware,845.55,0.6655,282.83
+311,16096,16096,Win back,"Quiet for 264 days, usually buys every 127 days",Home and decor,504.04,0.4395,282.51
+312,17454,17454,Win back,"Quiet for 192 days, usually buys every 56 days",Bags,502.97,0.4395,281.91
+313,15417,15417,Second order,First order 85 days ago,Bags,508.8,0.4484,280.64
+314,14317,14317,Second order,First order 64 days ago,Christmas,508.58,0.4484,280.51
+315,17415,17415,Second order,First order 79 days ago,Home and decor,507.84,0.4484,280.11
+316,14158,14158,Second order,First order 40 days ago,Home and decor,507.66,0.4484,280.01
+317,15721,15721,Second order,First order 11 days ago,Party and paper,507.08,0.4484,279.69
+318,15881,15881,Win back,"Quiet for 312 days, usually buys every 13 days",Baking and kitchen,438.24,0.3629,279.21
+319,14000,14000,Win back,"Quiet for 211 days, usually buys every 132 days",Other,497.44,0.4395,278.81
+320,17849,17849,Win back,"Quiet for 218 days, usually buys every 60 days",Home and decor,436.34,0.3629,278.0
+321,13243,13243,Win back,"Quiet for 203 days, usually buys every 107 days",Baking and kitchen,492.69,0.4395,276.15
+322,17358,17358,Win back,"Quiet for 303 days, usually buys every 88 days",Tea and tableware,433.02,0.3629,275.89
+323,15193,15193,Second order,First order 60 days ago,Home and decor,499.32,0.4484,275.41
+324,15300,15300,Second order,First order 64 days ago,Baking and kitchen,496.44,0.4484,273.82
+325,17333,17333,Second order,First order 85 days ago,Home and decor,494.25,0.4484,272.61
+326,15644,15644,Check in,"Quiet for 166 days, usually buys every 32 days",Baking and kitchen,813.0,0.6655,271.94
+327,13176,13176,Second order,First order 46 days ago,Candles and lights,492.84,0.4484,271.83
+328,13732,13732,Second order,First order 28 days ago,Baking and kitchen,491.86,0.4484,271.29
+329,18064,18064,Check in,"Quiet for 133 days, usually buys every 54 days",Bags,810.05,0.6655,270.95
+330,15000,15000,Second order,First order 47 days ago,Home and decor,490.52,0.4484,270.55
+331,14573,14573,Check in,"Quiet for 179 days, usually buys every 43 days",Home and decor,801.86,0.6655,268.21
+332,13153,13153,Second order,First order 5 days ago,Christmas,486.22,0.4484,268.18
+333,15266,15266,Win back,"Quiet for 338 days, usually buys every 91 days",Home and decor,420.85,0.3629,268.13
+334,16806,16806,Check in,"Quiet for 103 days, usually buys every 45 days",Home and decor,801.49,0.6655,268.09
+335,13720,13720,Check in,"Quiet for 116 days, usually buys every 46 days",Candles and lights,799.9,0.6655,267.56
+336,16504,16504,Second order,First order 25 days ago,Candles and lights,484.38,0.4484,267.17
+337,15224,15224,Win back,"Quiet for 358 days, usually buys every 84 days",Baking and kitchen,418.63,0.3629,266.72
+338,18216,18216,Second order,First order 31 days ago,Home and decor,481.75,0.4484,265.72
+339,13016,13016,Check in,"Quiet for 73 days, usually buys every 25 days",Baking and kitchen,789.89,0.6655,264.21
+340,12802,12802,Check in,"Quiet for 186 days, usually buys every 63 days",Other,788.08,0.6655,263.61
+341,15557,15557,Second order,First order 28 days ago,Candles and lights,473.65,0.4484,261.25
+342,16943,16943,Win back,"Quiet for 211 days, usually buys every 103 days",Home and decor,408.36,0.3629,260.18
+343,15976,15976,Check in,"Quiet for 165 days, usually buys every 77 days",Home and decor,773.14,0.6655,258.61
+344,16619,16619,Win back,"Quiet for 263 days, usually buys every 131 days",Home and decor,460.66,0.4395,258.19
+345,16714,16714,Win back,"Quiet for 218 days, usually buys every 151 days",Baking and kitchen,455.76,0.4395,255.45
+346,15716,15716,Check in,"Quiet for 145 days, usually buys every 59 days",Home and decor,763.68,0.6655,255.44
+347,12491,12491,Second order,First order 38 days ago,Toys and stationery,460.4,0.4484,253.94
+348,17461,17461,Check in,"Quiet for 22 days, usually buys at least weekly",Party and paper,757.46,0.6655,253.36
+349,15326,15326,Win back,"Quiet for 333 days, usually buys every 101 days",Home and decor,449.92,0.4395,252.18
+350,17604,17604,Win back,"Quiet for 217 days, usually buys every 93 days",Home and decor,394.42,0.3629,251.3
+351,14896,14896,Win back,"Quiet for 204 days, usually buys every 76 days",Home and decor,448.1,0.4395,251.16
+352,16520,16520,Check in,"Quiet for 186 days, usually buys every 92 days",Home and decor,749.26,0.6655,250.62
+353,15475,15475,Second order,First order 77 days ago,Home and decor,454.11,0.4484,250.47
+354,16634,16634,Win back,"Quiet for 222 days, usually buys every 93 days",Home and decor,446.32,0.4395,250.16
+355,14184,14184,Second order,First order 66 days ago,Home and decor,452.89,0.4484,249.8
+356,13723,13723,Win back,"Quiet for 217 days, usually buys every 79 days",Christmas,444.48,0.4395,249.13
+357,12448,12448,Second order,First order 44 days ago,Home and decor,449.45,0.4484,247.9
+358,15739,15739,Second order,First order 66 days ago,Tea and tableware,449.12,0.4484,247.72
+359,14247,14247,Win back,"Quiet for 278 days, usually buys every 68 days",Home and decor,384.86,0.3629,245.2
+360,14638,14638,Second order,First order 50 days ago,Home and decor,443.6,0.4484,244.67
+361,16404,16404,Second order,First order 70 days ago,Home and decor,443.05,0.4484,244.37
+362,14437,14437,Win back,"Quiet for 365 days, usually buys every 54 days",Baking and kitchen,383.47,0.3629,244.32
+363,14093,14093,Second order,First order 12 days ago,Other,442.85,0.4484,244.26
+364,12579,12579,Second order,First order 78 days ago,Baking and kitchen,440.42,0.4484,242.92
+365,18071,18071,Win back,"Quiet for 257 days, usually buys every 95 days",Home and decor,381.06,0.3629,242.79
+366,16025,16025,Second order,First order 29 days ago,Home and decor,439.66,0.4484,242.5
+367,17889,17889,Win back,"Quiet for 212 days, usually buys every 68 days",Baking and kitchen,379.22,0.3629,241.61
+368,15553,15553,Second order,First order 60 days ago,Christmas,437.23,0.4484,241.16
+369,15882,15882,Win back,"Quiet for 198 days, usually buys every 76 days",Candles and lights,377.86,0.3629,240.74
+370,17848,17848,Check in,"Quiet for 81 days, usually buys every 22 days",Home and decor,717.36,0.6655,239.95
+371,16236,16236,Second order,First order 78 days ago,Baking and kitchen,432.2,0.4484,238.39
+372,16881,16881,Second order,First order 66 days ago,Other,432.0,0.4484,238.28
+373,12795,12795,Second order,First order 18 days ago,Baking and kitchen,430.48,0.4484,237.44
+374,15450,15450,Second order,First order 30 days ago,Home and decor,429.84,0.4484,237.08
+375,15360,15360,Second order,First order 39 days ago,Candles and lights,427.93,0.4484,236.03
+376,12740,12740,Second order,First order 63 days ago,Baking and kitchen,427.6,0.4484,235.85
+377,16756,16756,Win back,"Quiet for 214 days, usually buys every 71 days",Home and decor,420.55,0.4395,235.71
+378,12947,12947,Check in,"Quiet for 143 days, usually buys every 46 days",Home and decor,703.64,0.6655,235.36
+379,15930,15930,Second order,First order 67 days ago,Home and decor,426.63,0.4484,235.31
+380,18240,18240,Second order,First order 46 days ago,Jewellery and accessories,422.58,0.4484,233.08
+381,14757,14757,Second order,First order 75 days ago,Home and decor,420.5,0.4484,231.93
+382,14124,14124,Second order,First order 84 days ago,Party and paper,419.58,0.4484,231.42
+383,13531,13531,Win back,"Quiet for 205 days, usually buys every 106 days",Bags,412.88,0.4395,231.41
+384,17912,17912,Win back,"Quiet for 310 days, usually buys every 13 days",Party and paper,360.1,0.3629,229.43
+385,15725,15725,Second order,First order 15 days ago,Candles and lights,415.25,0.4484,229.04
+386,14333,14333,Second order,First order 67 days ago,Home and decor,415.2,0.4484,229.01
+387,12573,12573,Win back,"Quiet for 227 days, usually buys every 60 days",Home and decor,358.7,0.3629,228.54
+388,17052,17052,Second order,First order 28 days ago,Christmas,413.75,0.4484,228.21
+389,15099,15099,Second order,First order 84 days ago,Home and decor,410.48,0.4484,226.41
+390,13951,13951,Check in,"Quiet for 176 days, usually buys every 59 days",Candles and lights,674.45,0.6655,225.6
+391,13900,13900,Check in,"Quiet for 183 days, usually buys every 88 days",Home and decor,673.8,0.6655,225.38
+392,14584,14584,Check in,"Quiet for 169 days, usually buys every 70 days",Home and decor,670.85,0.6655,224.39
+393,17379,17379,Second order,First order 11 days ago,Home and decor,404.66,0.4484,223.2
+394,12414,12414,Win back,"Quiet for 217 days, usually buys every 49 days",Party and paper,346.2,0.3629,220.58
+395,18164,18164,Second order,First order 37 days ago,Baking and kitchen,399.65,0.4484,220.43
+396,17874,17874,Check in,"Quiet for 185 days, usually buys every 14 days",Baking and kitchen,658.26,0.6655,220.18
+397,16696,16696,Check in,"Quiet for 135 days, usually buys every 38 days",Tea and tableware,657.9,0.6655,220.06
+398,15759,15759,Win back,"Quiet for 218 days, usually buys every 86 days",Other,345.1,0.3629,219.87
+399,17179,17179,Check in,"Quiet for 178 days, usually buys every 77 days",Baking and kitchen,657.04,0.6655,219.77
+400,13352,13352,Second order,First order 60 days ago,Home and decor,397.98,0.4484,219.51
+401,12824,12824,Second order,First order 59 days ago,Christmas,397.12,0.4484,219.04
+402,18067,18067,Second order,First order 40 days ago,Home and decor,396.33,0.4484,218.6
+403,16207,16207,Second order,First order 25 days ago,Home and decor,394.38,0.4484,217.53
+404,15098,15098,Check in,"Quiet for 182 days, usually buys at least weekly",Home and decor,649.5,0.6655,217.25
+405,15345,15345,Second order,First order 45 days ago,Home and decor,393.54,0.4484,217.06
+406,17961,17961,Check in,"Quiet for 21 days, usually buys at least weekly",Home and decor,648.22,0.6655,216.82
+407,17312,17312,Check in,"Quiet for 138 days, usually buys every 10 days",Candles and lights,644.3,0.6655,215.51
+408,17614,17614,Second order,First order 57 days ago,Home and decor,390.07,0.4484,215.15
+409,17936,17936,Second order,First order 5 days ago,Tea and tableware,389.84,0.4484,215.02
+410,14752,14752,Second order,First order 43 days ago,Other,389.64,0.4484,214.91
+411,12601,12601,Win back,"Quiet for 189 days, usually buys every 43 days",Home and decor,336.88,0.3629,214.63
+412,15592,15592,Second order,First order 46 days ago,Baking and kitchen,388.58,0.4484,214.33
+413,17897,17897,Check in,"Quiet for 172 days, usually buys every 50 days",Baking and kitchen,640.2,0.6655,214.14
+414,16226,16226,Win back,"Quiet for 203 days, usually buys every 52 days",Candles and lights,336.08,0.3629,214.13
+415,16982,16982,Second order,First order 60 days ago,Christmas,384.06,0.4484,211.83
+416,17931,17931,Check in,"Quiet for 134 days, usually buys every 41 days",Home and decor,627.68,0.6655,209.95
+417,16909,16909,Second order,First order 72 days ago,Home and decor,379.14,0.4484,209.12
+418,13372,13372,Second order,First order 89 days ago,Home and decor,378.64,0.4484,208.84
+419,14529,14529,Check in,"Quiet for 60 days, usually buys every 25 days",Tea and tableware,620.04,0.6655,207.4
+420,14021,14021,Check in,"Quiet for 155 days, usually buys every 73 days",Home and decor,618.38,0.6655,206.84
+421,13925,13925,Check in,"Quiet for 92 days, usually buys every 14 days",Baking and kitchen,616.65,0.6655,206.26
+422,13351,13351,Second order,First order 66 days ago,Home and decor,373.94,0.4484,206.25
+423,12544,12544,Second order,First order 36 days ago,Christmas,372.7,0.4484,205.57
+424,17356,17356,Win back,"Quiet for 311 days, usually buys every 94 days",Candles and lights,322.44,0.3629,205.44
+425,14692,14692,Check in,"Quiet for 137 days, usually buys every 44 days",Home and decor,613.21,0.6655,205.11
+426,14224,14224,Check in,"Quiet for 110 days, usually buys every 54 days",Baking and kitchen,613.12,0.6655,205.08
+427,14950,14950,Second order,First order 19 days ago,Home and decor,371.2,0.4484,204.74
+428,15975,15975,Second order,First order 84 days ago,Baking and kitchen,371.01,0.4484,204.64
+429,16758,16758,Second order,First order 65 days ago,Christmas,369.34,0.4484,203.71
+430,17911,17911,Second order,First order 9 days ago,Christmas,366.23,0.4484,202.0
+431,15343,15343,Second order,First order 87 days ago,Home and decor,364.5,0.4484,201.04
+432,14528,14528,Second order,First order 37 days ago,Candles and lights,364.22,0.4484,200.89
+433,16052,16052,Second order,First order 54 days ago,Home and decor,362.06,0.4484,199.7
+434,13844,13844,Second order,First order 11 days ago,Christmas,361.62,0.4484,199.46
+435,13298,13298,Second order,First order 1 days ago,Tea and tableware,360.0,0.4484,198.56
+436,13228,13228,Second order,First order 81 days ago,Bags,358.0,0.4484,197.46
+437,13462,13462,Win back,"Quiet for 252 days, usually buys every 118 days",Tea and tableware,309.57,0.3629,197.23
+438,16971,16971,Second order,First order 38 days ago,Baking and kitchen,357.21,0.4484,197.02
+439,12617,12617,Second order,First order 29 days ago,Party and paper,355.53,0.4484,196.1
+440,17639,17639,Win back,"Quiet for 276 days, usually buys every 41 days",Home and decor,307.58,0.3629,195.97
+441,14745,14745,Check in,"Quiet for 112 days, usually buys every 48 days",Bags,583.58,0.6655,195.2
+442,14804,14804,Second order,First order 8 days ago,Home and decor,353.27,0.4484,194.85
+443,12566,12566,Second order,First order 86 days ago,Home and decor,351.65,0.4484,193.96
+444,13923,13923,Second order,First order 53 days ago,Home and decor,351.13,0.4484,193.67
+445,13332,13332,Second order,First order 14 days ago,Tea and tableware,350.9,0.4484,193.54
+446,15717,15717,Win back,"Quiet for 234 days, usually buys every 90 days",Candles and lights,303.5,0.3629,193.37
+447,12532,12532,Second order,First order 30 days ago,Home and decor,349.83,0.4484,192.95
+448,13670,13670,Second order,First order 75 days ago,Christmas,349.7,0.4484,192.88
+449,13790,13790,Second order,First order 4 days ago,Jewellery and accessories,348.8,0.4484,192.39
+450,14867,14867,Check in,"Quiet for 185 days, usually buys every 37 days",Home and decor,573.14,0.6655,191.71
+451,16423,16423,Second order,First order 24 days ago,Christmas,346.12,0.4484,190.91
+452,13774,13774,Second order,First order 81 days ago,Baking and kitchen,345.0,0.4484,190.29
+453,15520,15520,Second order,First order 1 days ago,Home and decor,343.5,0.4484,189.46
+454,14231,14231,Check in,"Quiet for 183 days, usually buys every 89 days",Home and decor,565.98,0.6655,189.32
+455,16826,16826,Second order,First order 51 days ago,Home and decor,341.7,0.4484,188.47
+456,13347,13347,Second order,First order 70 days ago,Tea and tableware,341.36,0.4484,188.28
+457,17871,17871,Win back,"Quiet for 204 days, usually buys every 122 days",Baking and kitchen,295.2,0.3629,188.08
+458,17839,17839,Second order,First order 42 days ago,Other,338.8,0.4484,186.87
+459,17973,17973,Second order,First order 51 days ago,Christmas,337.04,0.4484,185.9
+460,18062,18062,Check in,"Quiet for 173 days, usually buys every 85 days",Baking and kitchen,555.26,0.6655,185.73
+461,17914,17914,Second order,First order 3 days ago,Party and paper,336.43,0.4484,185.56
+462,15619,15619,Second order,First order 10 days ago,Bags,336.4,0.4484,185.55
+463,15574,15574,Check in,"Quiet for 177 days, usually buys every 57 days",Other,550.52,0.6655,184.14
+464,16803,16803,Second order,First order 65 days ago,Home and decor,332.3,0.4484,183.28
+465,14320,14320,Win back,"Quiet for 206 days, usually buys every 120 days",Home and decor,324.93,0.4395,182.12
+466,17154,17154,Second order,First order 75 days ago,Home and decor,329.34,0.4484,181.65
+467,15153,15153,Second order,First order 31 days ago,Home and decor,329.25,0.4484,181.6
+468,16318,16318,Second order,First order 35 days ago,Toys and stationery,328.15,0.4484,181.0
+469,13223,13223,Win back,"Quiet for 200 days, usually buys every 93 days",Home and decor,283.2,0.3629,180.43
+470,13801,13801,Second order,First order 66 days ago,Home and decor,324.8,0.4484,179.15
+471,17793,17793,Second order,First order 25 days ago,Home and decor,323.04,0.4484,178.18
+472,16627,16627,Second order,First order 79 days ago,Baking and kitchen,322.8,0.4484,178.04
+473,14424,14424,Second order,First order 17 days ago,Tea and tableware,322.08,0.4484,177.65
+474,17955,17955,Win back,"Quiet for 198 days, usually buys every 93 days",Other,278.65,0.3629,177.53
+475,18117,18117,Second order,First order 25 days ago,Christmas,320.72,0.4484,176.9
+476,13986,13986,Second order,First order 17 days ago,Candles and lights,320.46,0.4484,176.75
+477,14703,14703,Second order,First order 14 days ago,Party and paper,318.17,0.4484,175.49
+478,15732,15732,Win back,"Quiet for 212 days, usually buys every 51 days",Bags,312.32,0.4395,175.05
+479,12650,12650,Second order,First order 3 days ago,Home and decor,314.44,0.4484,173.43
+480,17980,17980,Check in,"Quiet for 165 days, usually buys every 76 days",Candles and lights,516.71,0.6655,172.83
+481,13845,13845,Second order,First order 64 days ago,Home and decor,312.98,0.4484,172.63
+482,15318,15318,Second order,First order 3 days ago,Home and decor,312.62,0.4484,172.43
+483,14951,14951,Second order,First order 79 days ago,Tea and tableware,311.69,0.4484,171.92
+484,15185,15185,Second order,First order 70 days ago,Other,310.62,0.4484,171.33
+485,15699,15699,Second order,First order 17 days ago,Home and decor,309.65,0.4484,170.79
+486,12884,12884,Second order,First order 88 days ago,Home and decor,309.05,0.4484,170.46
+487,15010,15010,Second order,First order 35 days ago,Other,308.94,0.4484,170.4
+488,16956,16956,Second order,First order 17 days ago,Home and decor,308.74,0.4484,170.29
+489,16123,16123,Second order,First order 51 days ago,Tea and tableware,307.78,0.4484,169.76
+490,13142,13142,Second order,First order 19 days ago,Christmas,307.09,0.4484,169.38
+491,17146,17146,Check in,"Quiet for 105 days, usually buys every 48 days",Home and decor,504.06,0.6655,168.6
+492,16796,16796,Second order,First order 89 days ago,Christmas,305.62,0.4484,168.57
+493,16181,16181,Second order,First order 73 days ago,Other,305.54,0.4484,168.52
+494,14616,14616,Win back,"Quiet for 242 days, usually buys every 76 days",Home and decor,263.89,0.3629,168.13
+495,15535,15535,Check in,"Quiet for 173 days, usually buys every 55 days",Home and decor,499.28,0.6655,167.01
+496,17506,17506,Second order,First order 75 days ago,Home and decor,302.2,0.4484,166.68
+497,15667,15667,Second order,First order 39 days ago,Tea and tableware,301.32,0.4484,166.2
+498,15148,15148,Second order,First order 10 days ago,Toys and stationery,301.29,0.4484,166.18
+499,17824,17824,Second order,First order 51 days ago,Party and paper,298.4,0.4484,164.59
+500,14548,14548,Check in,"Quiet for 150 days, usually buys every 73 days",Candles and lights,489.6,0.6655,163.77
+501,13504,13504,Second order,First order 64 days ago,Baking and kitchen,295.93,0.4484,163.22
+502,13449,13449,Second order,First order 23 days ago,Tea and tableware,291.88,0.4484,160.99
+503,16159,16159,Win back,"Quiet for 281 days, usually buys every 152 days",Home and decor,286.64,0.4395,160.66
+504,16432,16432,Second order,First order 64 days ago,Baking and kitchen,287.4,0.4484,158.52
+505,17636,17636,Second order,First order 19 days ago,Home and decor,285.56,0.4484,157.5
+506,14450,14450,Check in,"Quiet for 180 days, usually buys every 72 days",Tea and tableware,466.18,0.6655,155.93
+507,17247,17247,Second order,First order 15 days ago,Christmas,282.19,0.4484,155.65
+508,17362,17362,Win back,"Quiet for 239 days, usually buys every 77 days",Candles and lights,243.84,0.3629,155.35
+509,13711,13711,Win back,"Quiet for 218 days, usually buys every 63 days",Candles and lights,275.9,0.4395,154.64
+510,15447,15447,Win back,"Quiet for 330 days, usually buys every 74 days",Home and decor,242.46,0.3629,154.48
+511,15556,15556,Second order,First order 24 days ago,Jewellery and accessories,279.77,0.4484,154.31
+512,14764,14764,Second order,First order 46 days ago,Tea and tableware,278.3,0.4484,153.5
+513,17498,17498,Second order,First order 75 days ago,Home and decor,272.22,0.4484,150.15
+514,12558,12558,Second order,First order 7 days ago,Toys and stationery,269.96,0.4484,148.9
+515,16611,16611,Check in,"Quiet for 186 days, usually buys every 91 days",Home and decor,444.27,0.6655,148.6
+516,17708,17708,Check in,"Quiet for 187 days, usually buys every 79 days",Home and decor,443.96,0.6655,148.5
+517,16654,16654,Check in,"Quiet for 141 days, usually buys every 67 days",Baking and kitchen,442.64,0.6655,148.06
+518,15320,15320,Second order,First order 44 days ago,Christmas,267.13,0.4484,147.34
+519,14863,14863,Second order,First order 29 days ago,Home and decor,266.76,0.4484,147.14
+520,15223,15223,Win back,"Quiet for 225 days, usually buys every 127 days",Baking and kitchen,227.45,0.3629,144.91
+521,17994,17994,Check in,"Quiet for 121 days, usually buys every 50 days",Other,432.69,0.6655,144.73
+522,17385,17385,Second order,First order 14 days ago,Other,261.11,0.4484,144.02
+523,17125,17125,Second order,First order 50 days ago,Home and decor,259.35,0.4484,143.05
+524,13127,13127,Second order,First order 77 days ago,Christmas,259.17,0.4484,142.95
+525,16027,16027,Check in,"Quiet for 91 days, usually buys every 44 days",Candles and lights,426.06,0.6655,142.51
+526,12430,12430,Second order,First order 43 days ago,Other,256.4,0.4484,141.42
+527,13806,13806,Second order,First order 63 days ago,Candles and lights,256.38,0.4484,141.41
+528,17896,17896,Second order,First order 23 days ago,Tea and tableware,256.32,0.4484,141.38
+529,14881,14881,Second order,First order 19 days ago,Home and decor,255.4,0.4484,140.87
+530,15035,15035,Second order,First order 89 days ago,Candles and lights,252.73,0.4484,139.4
+531,17460,17460,Check in,"Quiet for 94 days, usually buys every 39 days",Home and decor,416.4,0.6655,139.28
+532,13061,13061,Second order,First order 72 days ago,Christmas,248.61,0.4484,137.12
+533,13349,13349,Second order,First order 10 days ago,Home and decor,247.32,0.4484,136.41
+534,15783,15783,Second order,First order 10 days ago,Home and decor,246.3,0.4484,135.85
+535,12660,12660,Second order,First order 11 days ago,Baking and kitchen,245.1,0.4484,135.19
+536,16528,16528,Second order,First order 3 days ago,Candles and lights,244.41,0.4484,134.81
+537,16793,16793,Second order,First order 57 days ago,Party and paper,243.84,0.4484,134.49
+538,13886,13886,Second order,First order 71 days ago,Home and decor,243.56,0.4484,134.34
+539,16215,16215,Second order,First order 80 days ago,Home and decor,242.35,0.4484,133.67
+540,14512,14512,Check in,"Quiet for 187 days, usually buys every 91 days",Home and decor,398.56,0.6655,133.31
+541,15286,15286,Second order,First order 49 days ago,Tea and tableware,240.55,0.4484,132.68
+542,17684,17684,Second order,First order 43 days ago,Home and decor,239.41,0.4484,132.05
+543,16356,16356,Win back,"Quiet for 197 days, usually buys every 71 days",Home and decor,207.21,0.3629,132.02
+544,12718,12718,Second order,First order 71 days ago,Tea and tableware,238.25,0.4484,131.41
+545,16792,16792,Win back,"Quiet for 282 days, usually buys every 106 days",Home and decor,206.08,0.3629,131.3
+546,16026,16026,Second order,First order 43 days ago,Other,236.09,0.4484,130.22
+547,16947,16947,Win back,"Quiet for 235 days, usually buys every 103 days",Home and decor,202.7,0.3629,129.14
+548,13348,13348,Second order,First order 64 days ago,Baking and kitchen,233.76,0.4484,128.93
+549,15646,15646,Check in,"Quiet for 157 days, usually buys every 63 days",Baking and kitchen,381.16,0.6655,127.49
+550,12812,12812,Second order,First order 44 days ago,Baking and kitchen,229.64,0.4484,126.66
+551,17347,17347,Second order,First order 86 days ago,Tea and tableware,228.96,0.4484,126.29
+552,13146,13146,Second order,First order 26 days ago,Candles and lights,228.91,0.4484,126.26
+553,14357,14357,Second order,First order 43 days ago,Home and decor,225.77,0.4484,124.53
+554,15175,15175,Second order,First order 71 days ago,Other,224.14,0.4484,123.63
+555,16753,16753,Second order,First order 58 days ago,Christmas,223.92,0.4484,123.51
+556,13926,13926,Second order,First order 23 days ago,Home and decor,223.85,0.4484,123.47
+557,17987,17987,Check in,"Quiet for 185 days, usually buys every 91 days",Home and decor,365.4,0.6655,122.22
+558,13419,13419,Second order,First order 63 days ago,Party and paper,221.06,0.4484,121.93
+559,15790,15790,Second order,First order 10 days ago,Home and decor,220.85,0.4484,121.81
+560,16482,16482,Second order,First order 15 days ago,Home and decor,220.62,0.4484,121.69
+561,15885,15885,Check in,"Quiet for 92 days, usually buys every 42 days",Baking and kitchen,363.34,0.6655,121.53
+562,15096,15096,Second order,First order 42 days ago,Other,219.39,0.4484,121.01
+563,12702,12702,Second order,First order 19 days ago,Tea and tableware,219.0,0.4484,120.79
+564,13271,13271,Second order,First order 37 days ago,Home and decor,217.38,0.4484,119.9
+565,15604,15604,Second order,First order 52 days ago,Baking and kitchen,216.39,0.4484,119.35
+566,13858,13858,Second order,First order 57 days ago,Other,216.17,0.4484,119.23
+567,16179,16179,Second order,First order 60 days ago,Other,215.83,0.4484,119.04
+568,15768,15768,Check in,"Quiet for 115 days, usually buys every 19 days",Home and decor,355.22,0.6655,118.82
+569,14601,14601,Second order,First order 10 days ago,Candles and lights,213.96,0.4484,118.01
+570,17153,17153,Second order,First order 24 days ago,Bags,213.78,0.4484,117.91
+571,16591,16591,Second order,First order 68 days ago,Home and decor,213.5,0.4484,117.76
+572,12995,12995,Second order,First order 85 days ago,Tea and tableware,211.32,0.4484,116.56
+573,13532,13532,Second order,First order 33 days ago,Other,210.31,0.4484,116.0
+574,13828,13828,Second order,First order 22 days ago,Other,209.49,0.4484,115.55
+575,15327,15327,Second order,First order 52 days ago,Baking and kitchen,208.75,0.4484,115.14
+576,16914,16914,Second order,First order 36 days ago,Bags,208.46,0.4484,114.98
+577,18126,18126,Second order,First order 60 days ago,Home and decor,206.83,0.4484,114.08
+578,15758,15758,Second order,First order 24 days ago,Tea and tableware,205.25,0.4484,113.21
+579,17206,17206,Second order,First order 53 days ago,Party and paper,204.24,0.4484,112.65
+580,13017,13017,Second order,First order 7 days ago,Tea and tableware,204.0,0.4484,112.52
+581,18169,18169,Second order,First order 60 days ago,Home and decor,202.65,0.4484,111.77
+582,12891,12891,Check in,"Quiet for 185 days, usually buys every 47 days",Party and paper,331.0,0.6655,110.72
+583,15593,15593,Second order,First order 70 days ago,Baking and kitchen,199.8,0.4484,110.2
+584,13322,13322,Second order,First order 17 days ago,Home and decor,199.48,0.4484,110.03
+585,12581,12581,Second order,First order 39 days ago,Candles and lights,197.71,0.4484,109.05
+586,14789,14789,Second order,First order 28 days ago,Baking and kitchen,197.64,0.4484,109.01
+587,13856,13856,Check in,"Quiet for 168 days, usually buys every 45 days",Tea and tableware,325.65,0.6655,108.93
+588,14830,14830,Second order,First order 53 days ago,Christmas,197.13,0.4484,108.73
+589,13436,13436,Second order,First order 1 days ago,Home and decor,196.89,0.4484,108.6
+590,17010,17010,Second order,First order 18 days ago,Other,195.36,0.4484,107.75
+591,14666,14666,Second order,First order 24 days ago,Candles and lights,195.25,0.4484,107.69
+592,17475,17475,Second order,First order 79 days ago,Home and decor,194.37,0.4484,107.21
+593,14801,14801,Second order,First order 61 days ago,Jewellery and accessories,193.14,0.4484,106.53
+594,17904,17904,Second order,First order 21 days ago,Other,191.67,0.4484,105.72
+595,15692,15692,Second order,First order 28 days ago,Candles and lights,191.04,0.4484,105.37
+596,17885,17885,Second order,First order 12 days ago,Home and decor,190.19,0.4484,104.9
+597,18045,18045,Second order,First order 45 days ago,Home and decor,189.4,0.4484,104.47
+598,12893,12893,Second order,First order 30 days ago,Baking and kitchen,188.14,0.4484,103.77
+599,17279,17279,Second order,First order 57 days ago,Home and decor,187.83,0.4484,103.6
+600,15567,15567,Second order,First order 18 days ago,Baking and kitchen,186.01,0.4484,102.6
+601,16594,16594,Second order,First order 75 days ago,Home and decor,181.09,0.4484,99.88
+602,17253,17253,Second order,First order 18 days ago,Tea and tableware,178.26,0.4484,98.32
+603,12618,12618,Second order,First order 21 days ago,Home and decor,177.31,0.4484,97.8
+604,17947,17947,Second order,First order 37 days ago,Home and decor,176.68,0.4484,97.45
+605,18274,18274,Second order,First order 30 days ago,Baking and kitchen,175.92,0.4484,97.03
+606,13560,13560,Second order,First order 7 days ago,Home and decor,174.37,0.4484,96.18
+607,14518,14518,Second order,First order 64 days ago,Home and decor,174.37,0.4484,96.18
+608,15335,15335,Second order,First order 53 days ago,Home and decor,173.97,0.4484,95.96
+609,13690,13690,Second order,First order 59 days ago,Baking and kitchen,172.25,0.4484,95.01
+610,12442,12442,Second order,First order 3 days ago,Party and paper,172.06,0.4484,94.9
+611,14860,14860,Second order,First order 19 days ago,Home and decor,170.32,0.4484,93.94
+612,14218,14218,Second order,First order 42 days ago,Home and decor,169.48,0.4484,93.48
+613,12367,12367,Second order,First order 4 days ago,Tea and tableware,168.9,0.4484,93.16
+614,14578,14578,Second order,First order 3 days ago,Tea and tableware,168.63,0.4484,93.01
+615,18088,18088,Second order,First order 61 days ago,Candles and lights,167.67,0.4484,92.48
+616,15483,15483,Check in,"Quiet for 161 days, usually buys every 58 days",Home and decor,276.23,0.6655,92.39
+617,18014,18014,Second order,First order 28 days ago,Home and decor,166.42,0.4484,91.79
+618,17650,17650,Second order,First order 21 days ago,Baking and kitchen,166.08,0.4484,91.6
+619,14485,14485,Second order,First order 38 days ago,Christmas,165.75,0.4484,91.42
+620,15904,15904,Second order,First order 8 days ago,Home and decor,164.68,0.4484,90.83
+621,13603,13603,Second order,First order 26 days ago,Home and decor,164.34,0.4484,90.64
+622,17600,17600,Second order,First order 17 days ago,Tea and tableware,161.67,0.4484,89.17
+623,14362,14362,Second order,First order 22 days ago,Tea and tableware,161.2,0.4484,88.91
+624,14089,14089,Second order,First order 56 days ago,Toys and stationery,161.0,0.4484,88.8
+625,12966,12966,Second order,First order 9 days ago,Candles and lights,160.18,0.4484,88.35
+626,16213,16213,Second order,First order 78 days ago,Home and decor,159.0,0.4484,87.7
+627,18190,18190,Win back,"Quiet for 192 days, usually buys every 131 days",Candles and lights,137.26,0.3629,87.45
+628,15348,15348,Second order,First order 72 days ago,Home and decor,158.04,0.4484,87.17
+629,17832,17832,Second order,First order 49 days ago,Candles and lights,155.37,0.4484,85.7
+630,15740,15740,Second order,First order 49 days ago,Home and decor,154.88,0.4484,85.43
+631,12602,12602,Second order,First order 58 days ago,Party and paper,153.12,0.4484,84.46
+632,16248,16248,Second order,First order 61 days ago,Toys and stationery,152.94,0.4484,84.36
+633,13697,13697,Second order,First order 38 days ago,Tea and tableware,151.3,0.4484,83.45
+634,16337,16337,Second order,First order 36 days ago,Toys and stationery,151.05,0.4484,83.31
+635,14073,14073,Second order,First order 32 days ago,Home and decor,151.04,0.4484,83.31
+636,17969,17969,Check in,"Quiet for 166 days, usually buys every 30 days",Candles and lights,246.6,0.6655,82.48
+637,15435,15435,Second order,First order 22 days ago,Baking and kitchen,149.29,0.4484,82.34
+638,14098,14098,Second order,First order 36 days ago,Tea and tableware,147.35,0.4484,81.27
+639,17030,17030,Second order,First order 63 days ago,Baking and kitchen,146.87,0.4484,81.01
+640,13866,13866,Second order,First order 74 days ago,Baking and kitchen,145.67,0.4484,80.35
+641,15937,15937,Second order,First order 64 days ago,Tea and tableware,145.35,0.4484,80.17
+642,14109,14109,Second order,First order 72 days ago,Home and decor,144.2,0.4484,79.54
+643,12587,12587,Second order,First order 7 days ago,Bags,144.0,0.4484,79.43
+644,15917,15917,Win back,"Quiet for 247 days, usually buys every 122 days",Home and decor,122.65,0.3629,78.14
+645,13483,13483,Second order,First order 65 days ago,Other,140.34,0.4484,77.41
+646,18209,18209,Second order,First order 28 days ago,Home and decor,139.1,0.4484,76.72
+647,15938,15938,Check in,"Quiet for 112 days, usually buys every 56 days",Candles and lights,229.2,0.6655,76.66
+648,13279,13279,Second order,First order 78 days ago,Tea and tableware,137.75,0.4484,75.98
+649,15836,15836,Second order,First order 50 days ago,Home and decor,137.37,0.4484,75.77
+650,15419,15419,Second order,First order 24 days ago,Toys and stationery,135.86,0.4484,74.94
+651,13364,13364,Second order,First order 71 days ago,Home and decor,134.96,0.4484,74.44
+652,14174,14174,Second order,First order 33 days ago,Home and decor,134.46,0.4484,74.16
+653,14349,14349,Second order,First order 10 days ago,Home and decor,133.5,0.4484,73.63
+654,17297,17297,Second order,First order 17 days ago,Home and decor,131.78,0.4484,72.69
+655,15844,15844,Second order,First order 46 days ago,Christmas,130.74,0.4484,72.11
+656,15912,15912,Check in,"Quiet for 178 days, usually buys every 69 days",Candles and lights,209.86,0.6655,70.19
+657,17707,17707,Check in,"Quiet for 185 days, usually buys every 78 days",Tea and tableware,208.2,0.6655,69.64
+658,15463,15463,Second order,First order 29 days ago,Home and decor,126.14,0.4484,69.57
+659,13522,13522,Second order,First order 30 days ago,Tea and tableware,125.8,0.4484,69.39
+660,15017,15017,Second order,First order 33 days ago,Home and decor,125.58,0.4484,69.27
+661,17148,17148,Second order,First order 51 days ago,Candles and lights,124.88,0.4484,68.88
+662,13876,13876,Second order,First order 63 days ago,Home and decor,122.7,0.4484,67.68
+663,13638,13638,Second order,First order 15 days ago,Christmas,122.64,0.4484,67.64
+664,13182,13182,Second order,First order 45 days ago,Party and paper,121.18,0.4484,66.84
+665,18015,18015,Second order,First order 4 days ago,Home and decor,120.03,0.4484,66.2
+666,17079,17079,Second order,First order 78 days ago,Party and paper,118.8,0.4484,65.53
+667,13193,13193,Second order,First order 61 days ago,Home and decor,117.88,0.4484,65.02
+668,16959,16959,Second order,First order 87 days ago,Tea and tableware,117.35,0.4484,64.73
+669,13170,13170,Second order,First order 26 days ago,Toys and stationery,116.01,0.4484,63.99
+670,13188,13188,Second order,First order 11 days ago,Candles and lights,114.6,0.4484,63.21
+671,14974,14974,Second order,First order 37 days ago,Baking and kitchen,114.39,0.4484,63.09
+672,14652,14652,Second order,First order 77 days ago,Baking and kitchen,114.18,0.4484,62.98
+673,12938,12938,Second order,First order 25 days ago,Home and decor,114.14,0.4484,62.96
+674,14582,14582,Second order,First order 40 days ago,Other,114.11,0.4484,62.94
+675,18105,18105,Second order,First order 37 days ago,Home and decor,113.48,0.4484,62.59
+676,15610,15610,Second order,First order 51 days ago,Bags,112.46,0.4484,62.03
+677,12756,12756,Second order,First order 86 days ago,Home and decor,112.08,0.4484,61.82
+678,17957,17957,Second order,First order 66 days ago,Party and paper,111.68,0.4484,61.6
+679,15853,15853,Second order,First order 51 days ago,Party and paper,110.8,0.4484,61.11
+680,14641,14641,Second order,First order 21 days ago,Home and decor,110.46,0.4484,60.93
+681,17836,17836,Second order,First order 47 days ago,Candles and lights,110.21,0.4484,60.79
+682,16363,16363,Second order,First order 53 days ago,Candles and lights,109.36,0.4484,60.32
+683,14345,14345,Second order,First order 38 days ago,Tea and tableware,108.98,0.4484,60.11
+684,16106,16106,Second order,First order 65 days ago,Party and paper,108.38,0.4484,59.78
+685,14661,14661,Second order,First order 26 days ago,Baking and kitchen,107.95,0.4484,59.54
+686,15168,15168,Second order,First order 25 days ago,Christmas,106.56,0.4484,58.77
+687,17791,17791,Second order,First order 29 days ago,Baking and kitchen,106.1,0.4484,58.52
+688,14027,14027,Second order,First order 60 days ago,Baking and kitchen,104.82,0.4484,57.81
+689,16516,16516,Second order,First order 30 days ago,Baking and kitchen,101.7,0.4484,56.09
+690,14946,14946,Second order,First order 14 days ago,Christmas,100.9,0.4484,55.65
+691,17427,17427,Second order,First order 71 days ago,Home and decor,100.8,0.4484,55.6
+692,17538,17538,Second order,First order 25 days ago,Christmas,98.42,0.4484,54.28
+693,17895,17895,Second order,First order 44 days ago,Christmas,98.0,0.4484,54.05
+694,18033,18033,Second order,First order 65 days ago,Bags,97.97,0.4484,54.04
+695,12984,12984,Second order,First order 18 days ago,Bags,97.5,0.4484,53.78
+696,14642,14642,Second order,First order 58 days ago,Tea and tableware,96.12,0.4484,53.02
+697,18249,18249,Second order,First order 17 days ago,Candles and lights,95.34,0.4484,52.59
+698,14054,14054,Second order,First order 65 days ago,Bags,92.46,0.4484,51.0
+699,13160,13160,Second order,First order 22 days ago,Home and decor,91.8,0.4484,50.63
+700,12659,12659,Second order,First order 29 days ago,Baking and kitchen,91.68,0.4484,50.57
+701,13947,13947,Second order,First order 65 days ago,Home and decor,90.6,0.4484,49.97
+702,16597,16597,Second order,First order 4 days ago,Home and decor,90.04,0.4484,49.66
+703,13006,13006,Second order,First order 56 days ago,Baking and kitchen,81.57,0.4484,44.99
+704,17620,17620,Second order,First order 59 days ago,Baking and kitchen,81.44,0.4484,44.92
+705,16789,16789,Second order,First order 8 days ago,Party and paper,80.8,0.4484,44.57
+706,17942,17942,Second order,First order 7 days ago,Home and decor,77.5,0.4484,42.75
+707,17628,17628,Second order,First order 81 days ago,Baking and kitchen,75.75,0.4484,41.78
+708,13095,13095,Second order,First order 70 days ago,Party and paper,74.4,0.4484,41.04
+709,16171,16171,Second order,First order 59 days ago,Baking and kitchen,73.2,0.4484,40.37
+710,13938,13938,Second order,First order 35 days ago,Baking and kitchen,71.66,0.4484,39.53
+711,13366,13366,Second order,First order 50 days ago,Party and paper,56.16,0.4484,30.98
+712,18184,18184,Second order,First order 15 days ago,Other,49.8,0.4484,27.47
+713,14300,14300,Second order,First order 18 days ago,Party and paper,43.2,0.4484,23.83
+714,18019,18019,Second order,First order 51 days ago,Baking and kitchen,38.45,0.4484,21.21
+715,17831,17831,Second order,First order 33 days ago,Tea and tableware,35.4,0.4484,19.53
+716,15744,15744,Second order,First order 77 days ago,Christmas,34.8,0.4484,19.19
+717,15657,15657,Second order,First order 22 days ago,Baking and kitchen,30.0,0.4484,16.55
+718,17986,17986,Second order,First order 56 days ago,Bags,20.8,0.4484,11.47
+719,16953,16953,Second order,First order 30 days ago,Bags,20.8,0.4484,11.47
+720,16878,16878,Second order,First order 84 days ago,Bags,13.3,0.4484,7.34
+721,14792,14792,Second order,First order 63 days ago,Bags,6.2,0.4484,3.42
+722,13762,13762,Win back,"Quiet for 218 days, usually buys every 120 days",Candles and lights,0.0,0.4395,0.0

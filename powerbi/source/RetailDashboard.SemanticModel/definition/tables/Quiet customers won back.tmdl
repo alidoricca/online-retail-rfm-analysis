@@ -1,0 +1,13 @@
+/// Settings for the What if page: Win back quiet big spenders. Whole percentages.
+table 'Quiet customers won back'
+	lineageTag: 8e39bb89-2a23-52d2-b65a-b07454a12e1c
+
+	column 'Quiet customers won back'
+		formatString: 0"%"
+		lineageTag: a3258d71-2276-5f7d-81a9-75347d70399c
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition 'Quiet customers won back' = calculated
+		mode: import
+		source = { 0, 10, 20, 30, 50 }

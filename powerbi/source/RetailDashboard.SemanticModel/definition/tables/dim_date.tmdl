@@ -1,0 +1,50 @@
+/// One row per calendar day. A trading year runs December to November.
+table dim_date
+	lineageTag: 0477d5b3-c337-5437-b04c-3cdbfcff65f1
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: dd mmm yyyy
+		lineageTag: d77f12a7-a1e6-5621-8100-4b641cb9ccd6
+		summarizeBy: none
+		sourceColumn: Date
+
+	column MonthStart
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 06184373-a305-5e15-bd97-02be415df8bf
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+	column MonthName
+		dataType: string
+		lineageTag: 0dab4c51-81ff-59ca-8b7c-438d9dce824b
+		summarizeBy: none
+		sourceColumn: MonthName
+		sortByColumn: TradingMonth
+
+	column TradingMonth
+		dataType: int64
+		isHidden
+		lineageTag: d65462e4-3502-56da-8444-9fbbc939155c
+		summarizeBy: none
+		sourceColumn: TradingMonth
+
+	column TradingYear
+		dataType: string
+		lineageTag: 4074822a-4b69-598d-9f04-ca4c524297bc
+		summarizeBy: none
+		sourceColumn: TradingYear
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText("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", BinaryEncoding.Base64), Compression.Deflate), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"Date", type date}, {"MonthStart", type date}, {"MonthName", type text}, {"TradingMonth", Int64.Type}, {"TradingYear", type text}}, "en-GB")
+				in
+				    Typed

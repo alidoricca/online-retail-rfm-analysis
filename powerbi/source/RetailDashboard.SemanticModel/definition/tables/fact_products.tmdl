@@ -1,0 +1,147 @@
+/// Monthly sales by product and customer group. Postage, fees and two giant orders cancelled within minutes are left out.
+table fact_products
+	lineageTag: e8b6727e-73cd-569b-a181-c1bf071c80e1
+
+	/// Product sales net of returns.
+	measure 'Product Revenue' = SUM ( fact_products[Sales] ) - SUM ( fact_products[Returned] )
+		formatString: £#,0
+		lineageTag: 2db1ab46-de7a-5663-94f4-428331cbe329
+
+	/// Returned value as a share of product sales.
+	measure 'Product Return Rate' = DIVIDE ( SUM ( fact_products[Returned] ), SUM ( fact_products[Sales] ) )
+		formatString: 0.0%
+		lineageTag: db91cdff-909f-5518-a70f-fcfc9966c36d
+
+	/// December 2009 to November 2010.
+	measure 'Product Revenue Year 1' = CALCULATE ( [Product Revenue], dim_date[TradingYear] = "Dec 2009 - Nov 2010" )
+		formatString: £#,0
+		lineageTag: f56d7652-808f-54db-8f8f-6eef49423b1a
+
+	/// December 2010 to November 2011.
+	measure 'Product Revenue Year 2' = CALCULATE ( [Product Revenue], dim_date[TradingYear] = "Dec 2010 - Nov 2011" )
+		formatString: £#,0
+		lineageTag: 88cc6de4-e8c9-54d0-8877-8d559fcbee07
+
+	/// Year 2 minus year 1.
+	measure 'Product Revenue Growth' = [Product Revenue Year 2] - [Product Revenue Year 1]
+		formatString: +£#,0;-£#,0;£0
+		lineageTag: 0b38a915-5db9-5e90-b0dd-8420f9b8133c
+
+	/// Products with at least one sale.
+	measure 'Products Sold' = CALCULATE ( DISTINCTCOUNT ( fact_products[ProductCode] ), fact_products[Sales] > 0 )
+		formatString: #,0
+		lineageTag: df8c4979-61ca-5815-addb-d96614f39c5f
+
+	/// How Champions split their spending across product groups.
+	measure 'Champions Share of Spending' = DIVIDE ( CALCULATE ( SUM ( fact_products[Sales] ), fact_products[Champion] = 1 ), CALCULATE ( SUM ( fact_products[Sales] ), fact_products[Champion] = 1, ALLSELECTED ( dim_product ) ) )
+		formatString: 0.0%
+		lineageTag: 505f920a-7b1e-508f-9747-695eb3c17441
+
+	/// How other identified customers split their spending.
+	measure 'Others Share of Spending' = DIVIDE ( CALCULATE ( SUM ( fact_products[Sales] ), fact_products[Champion] = 0, KEEPFILTERS ( NOT fact_products[CustomerGroup] IN { "Guest checkout", "Returns only" } ) ), CALCULATE ( SUM ( fact_products[Sales] ), fact_products[Champion] = 0, KEEPFILTERS ( NOT fact_products[CustomerGroup] IN { "Guest checkout", "Returns only" } ), ALLSELECTED ( dim_product ) ) )
+		formatString: 0.0%
+		lineageTag: 6a67a481-af81-5bab-a160-cbd1dd4eea8b
+
+	/// Title for the product group chart.
+	measure 'Product Group Title' = 
+			CALCULATE (
+				VAR groupGrowth = ADDCOLUMNS ( FILTER ( VALUES ( dim_product[ProductGroup] ), dim_product[ProductGroup] <> "Other" ), "@growth", [Product Revenue Growth] )
+				VAR best = TOPN ( 1, groupGrowth, [@growth], DESC )
+				VAR worst = TOPN ( 1, groupGrowth, [@growth], ASC )
+				VAR bestGrowth = MAXX ( best, [@growth] )
+				VAR worstGrowth = MINX ( worst, [@growth] )
+				RETURN
+					MAXX ( best, dim_product[ProductGroup] ) & IF ( bestGrowth > 0, " grew, " & MAXX ( worst, dim_product[ProductGroup] ) & IF ( worstGrowth < 0, " shrank", " grew least" ), " held up best" ),
+				REMOVEFILTERS ( dim_product )
+			)
+		displayFolder: Titles and text
+		lineageTag: 3589ebde-81da-5dbd-a5eb-b427ec1b583c
+
+	/// Product group with the largest increase in revenue.
+	measure 'Largest Increase Group' = 
+			CALCULATE (
+				VAR groupGrowth = ADDCOLUMNS ( FILTER ( VALUES ( dim_product[ProductGroup] ), dim_product[ProductGroup] <> "Other" ), "@growth", [Product Revenue Growth] )
+				VAR best = TOPN ( 1, groupGrowth, [@growth], DESC )
+				VAR worst = TOPN ( 1, groupGrowth, [@growth], ASC )
+				VAR bestGrowth = MAXX ( best, [@growth] )
+				VAR worstGrowth = MINX ( worst, [@growth] )
+				RETURN
+					MAXX ( best, dim_product[ProductGroup] ),
+				REMOVEFILTERS ( dim_product )
+			)
+		displayFolder: Titles and text
+		lineageTag: 9f483346-9632-5e22-9f29-a9aa7b4903ab
+
+	/// Change for the group with the largest increase.
+	measure 'Largest Increase Group Detail' = 
+			CALCULATE (
+				VAR groupGrowth = ADDCOLUMNS ( FILTER ( VALUES ( dim_product[ProductGroup] ), dim_product[ProductGroup] <> "Other" ), "@growth", [Product Revenue Growth] )
+				VAR best = TOPN ( 1, groupGrowth, [@growth], DESC )
+				VAR worst = TOPN ( 1, groupGrowth, [@growth], ASC )
+				VAR bestGrowth = MAXX ( best, [@growth] )
+				VAR worstGrowth = MINX ( worst, [@growth] )
+				RETURN
+					FORMAT ( DIVIDE ( bestGrowth, 1000 ), "+£#,0;-£#,0;£0" ) & "K, year 2 vs year 1",
+				REMOVEFILTERS ( dim_product )
+			)
+		displayFolder: Titles and text
+		lineageTag: 8a28e6ca-16cd-5365-8715-e56998b907f2
+
+	/// Red for product groups that shrank.
+	measure 'Growth Color' = 
+			IF ( [Product Revenue Growth] < 0, "#B73A3A", "#1F5FA8" )
+		displayFolder: Titles and text
+		lineageTag: f2b0ff3c-671e-5473-a37e-6f9b3e5c59db
+
+	column ProductCode
+		dataType: string
+		isHidden
+		lineageTag: 692ebcd7-990b-56cc-b927-a46dfab49961
+		summarizeBy: none
+		sourceColumn: ProductCode
+
+	column SalesMonth
+		dataType: dateTime
+		isHidden
+		formatString: dd mmm yyyy
+		lineageTag: 15fc1d96-a68a-57c5-9ab0-3b726ed2ea22
+		summarizeBy: none
+		sourceColumn: SalesMonth
+
+	column CustomerGroup
+		dataType: string
+		lineageTag: 5f4f1c78-081d-504f-a39b-2dec8117e1d4
+		summarizeBy: none
+		sourceColumn: CustomerGroup
+
+	column Champion
+		dataType: int64
+		isHidden
+		lineageTag: d51c94f8-e7d5-5492-a6f5-4ace3e29c4c1
+		summarizeBy: none
+		sourceColumn: Champion
+
+	column Sales
+		dataType: double
+		isHidden
+		lineageTag: b9a47a4b-dbf1-5f7c-abd6-696e6e287dbc
+		summarizeBy: none
+		sourceColumn: Sales
+
+	column Returned
+		dataType: double
+		isHidden
+		lineageTag: 93c30949-5dda-5fce-83db-6568fb7de341
+		summarizeBy: none
+		sourceColumn: Returned
+
+	partition fact_products = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText(Text.Combine({fact_products_part1, fact_products_part2, fact_products_part3, fact_products_part4}), BinaryEncoding.Base64), Compression.Deflate), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"ProductCode", type text}, {"SalesMonth", type date}, {"CustomerGroup", type text}, {"Champion", Int64.Type}, {"Sales", type number}, {"Returned", type number}}, "en-GB")
+				in
+				    Typed
